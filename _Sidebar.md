@@ -4,7 +4,7 @@ API Quick Links
 Mirror APIs
 -----------
 
-* [[index][Home]]
+* [[index|Home]]
 * [[download|download-api]]
 * [[readme|readme-api]]
 * [[meta|meta-api]
