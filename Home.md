@@ -168,7 +168,7 @@ Consult the documentation for each for how the returned values may differ
 between mirror and API servers.
 
 * [[download|download-api]]: Download a distribution zip archive.
-* [[readme|readme-api]: Returns the `README` file from a single release of a distribution.
+* [[readme|readme-api]]: Returns the `README` file from a single release of a distribution.
 * [[meta|meta-api]: Returns the `META.json` describing a single release of a distribution.
 * [[dist|dist-api]: Returns JSON describing all releases of distribution.
 * [[extension|extension-api]: Returns JSON describing all distributions and releases of an extension.
