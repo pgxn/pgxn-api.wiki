@@ -187,7 +187,7 @@ These APIs are offered only by API servers.
   Results are returned in JSON format.
 * [[source|source-api]]: Provides simple access to the contents of a release
   of a distribution, suitable for browsing in a Web browser.
-* [[userlist|userlist-api]]: Returns JSON describing PGXN users.
+* [[userlist|userlist-api]]: Returns JSON listing PGXN users.
 
 Status Codes
 ------------
