@@ -14,7 +14,7 @@ Mirror APIs
 * [[tag|tag-api]]
 * [[stats|stats-api]]
 * [[mirrors|mirrors-api]]
-* [[spec|spec-api]]:
+* [[spec|spec-api]]
 
 API Server APIs
 ---------------
