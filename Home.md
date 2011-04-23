@@ -173,9 +173,9 @@ between mirror and API servers.
 
 * [[download|download-api]]: Download a distribution zip archive.
 * [[readme|readme-api]]: Returns the `README` file from a single release of a distribution.
-* [[meta|meta-api]: Returns the `META.json` describing a single release of a distribution.
-* [[dist|dist-api]: Returns JSON describing all releases of distribution.
-* [[extension|extension-api]: Returns JSON describing all distributions and releases of an extension.
+* [[meta|meta-api]]: Returns the `META.json` describing a single release of a distribution.
+* [[dist|dist-api]]: Returns JSON describing all releases of distribution.
+* [[extension|extension-api]]: Returns JSON describing all distributions and releases of an extension.
 * [[user|user-api]]: Returns JSON describing a user and all distributions released by that user.
 * [[tag|tag-api]]: Returns JSON listing all distributions releases tagged with a specific tag.
 * [[stats|stats-api]]: Returns JSON with statistics on objects managed on the network.
