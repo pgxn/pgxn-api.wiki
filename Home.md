@@ -48,6 +48,10 @@ document, or "Index," at the root of the mirror server or API URL. Examples:
 * [PGXN Master Mirror](http://master.pgxn.org/index.json)
 * [PGXN API Server](http://api.pgxn.org/index.json)
 
+All clients **must** access this URI before any other in order to be able to
+construct the URIs for all other API calls. This is the only file that is
+guaranteed to be available at the same address at all times.
+
 ### Structure ###
 
 The contents of the Index is a JSON object identifying all available APIs. An
