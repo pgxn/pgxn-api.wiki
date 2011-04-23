@@ -53,6 +53,7 @@ document, or "Index," at the root of the mirror server or API URL. Examples:
 The contents of the Index is a JSON object identifying all available APIs. An
 example from a mirror server:
 
+```javascript
     {
        "download":  "/dist/{dist}/{version}/{dist}-{version}.pgz",
        "readme":    "/dist/{dist}/{version}/README.txt",
@@ -65,9 +66,11 @@ example from a mirror server:
        "mirrors":   "/meta/mirrors.json",
        "spec":      "/meta/spec.{format}"
     }
+```
 
 PGXN API servers provide a superset of the mirror APIs; An example:
 
+```javascript
     {
        "dist": "/dist/{dist}.json",
        "download": "/dist/{dist}/{version}/{dist}-{version}.pgz",
@@ -84,6 +87,7 @@ PGXN API servers provide a superset of the mirror APIs; An example:
        "user": "/user/{user}.json",
        "userlist": "/users/{char}.json"
     }
+```
 
 The object keys name available REST APIs. The values are
 [URI Templates](http://tools.ietf.org/html/draft-gregorio-uritemplate),
