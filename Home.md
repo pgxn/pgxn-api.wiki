@@ -3,7 +3,7 @@ The PGXN API
 
 This GitHub repository contains the source code for the [PGXN
 API](http://api.pgxn.org). If you're interested in the details of how it
-works, [check it out](../). This wiki, however, documents the REST API
+works, [check it out](./). This wiki, however, documents the REST API
 provided by PGXN mirrors and the PGXN API, which is itself a superset of the
 mirror API.
 
@@ -23,7 +23,7 @@ this documentation, it will be assumed that all mirror servers provide the
 same API. The master mirror therefore will not be mentioned again.
 
 **API Server:** As PGXN mirror that provides a superset of the mirror API, and
-is powerd by [PGXN::API](../), the code managed in this GitHub repository.
+is powerd by [PGXN::API](./), the code managed in this GitHub repository.
 This wiki documents the API it provides.
 
 **PGXN Site:** A simple Web server that displays the contents of the a PGXN
@@ -210,6 +210,6 @@ Other Resources
 
 If you have any questions about the PGXN Mirror and API Server APIs, please
 post them to the [PGXN Users list](http://groups.google.com/group/pgxn-users).
-If you find any bugs in the API, please [report them](../issues/). To follow
+If you find any bugs in the API, please [report them](./issues/). To follow
 news about PGXN, subscribe to the [blog](http://blog.pgxn.org/) and the
 [Twitter stream](http://twitter.com/pgxn/).
