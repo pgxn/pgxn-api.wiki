@@ -58,7 +58,7 @@ APIs
 ----
 
 The following is a comprehensive list of all available APIs. Other than the
-[[index|index-api] API, all are named for index key names. Follow the link to
+[[index|index-api]] API, all are named for index key names. Follow the link to
 each document to learn about additional parameters and the structure of the
 returned content.
 
