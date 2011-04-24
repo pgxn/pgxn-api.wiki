@@ -1,10 +1,10 @@
 Download API
 ============
 
-**Name:** `download`
-**Params:** None.
-**Returns:** `application/zip`
-**URI Template Variables:** `{dist}`, `{version}`
+* **Name:** `download`
+* **Params:** None.
+* **Returns:** `application/zip`
+* **URI Template Variables:** `{dist}`, `{version}`
 
 Returns a distribution download zip file. Use requires that the distribution
 name and version be known; these can be retrieved from the following APIs:
