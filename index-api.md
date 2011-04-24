@@ -124,27 +124,30 @@ Example
 Here's a very simple example in Perl of fetching the index JSON, parsing it,
 and compiling the templates:
 
-    use HTTP::Tiny;
-    use URI;
-    use JSON;
+```perl
+use HTTP::Tiny;
+use URI;
+use JSON;
 
-    my $req = HTTP::Tiny->new;
-    my $url = URI->new('http://api.pgxn.org/index.json');
-    my $res = $req->get($url);
-    die "Request for $url failed: $res->{status}: $res->{reason}\n"
-        unless $res->{success};
-    my $table = JSON->new->utf8->decode($res->{content});
+my $req = HTTP::Tiny->new;
+my $url = URI->new('http://api.pgxn.org/index.json');
+my $res = $req->get($url);
+die "Request for $url failed: $res->{status}: $res->{reason}\n"
+    unless $res->{success};
+my $table = JSON->new->utf8->decode($res->{content});
+```
 
 To get the URI to download a the pair 1.1.0 distribution, create the URI from
 the `download` template:
 
-    use URI::Template;
-    my $tmpl = URI::Template->new($table->{download});
-    my $download_uri = $tmpl->process({
-        dist    => 'pair',
-        version => '1.1.0',
-    });
-
+```perl
+use URI::Template;
+my $tmpl = URI::Template->new($table->{download});
+my $download_uri = $tmpl->process({
+    dist    => 'pair',
+    version => '1.1.0',
+});
+```
 Consult the documentation for each individual API for list of relevant
 template variables.
 
