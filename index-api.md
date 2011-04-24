@@ -148,6 +148,7 @@ my $download_uri = $tmpl->process({
     version => '1.1.0',
 });
 ```
+
 Consult the documentation for each individual API for list of relevant
 template variables.
 
