@@ -24,6 +24,7 @@ and stored the data in the `$table` hash, you can fetch version 1.1.0 of the
 
 ```perl
 use URI::Template;
+use HTTP::Tiny;
 my $tmpl = URI::Template->new($table->{download});
 my $uri = $tmpl->process({
     dist    => 'pair',
