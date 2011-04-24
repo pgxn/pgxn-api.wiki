@@ -42,128 +42,25 @@ transparent access to that API.
 Entry Point
 -----------
 
-The entry point for all PGXN mirrors and API Servers is the `index.json`
-document, or "Index," at the root of the mirror server or API URL. Examples:
+The entry point for all PGXN mirrors and API Servers is the
+[[index|index-api]] at the root of the mirror server or API URL. It maps all
+other APIs to URI templates. Examples:
 
 * [PGXN Master Mirror](http://master.pgxn.org/index.json)
 * [PGXN API Server](http://api.pgxn.org/index.json)
 
 All clients **must** access this URI before any other in order to be able to
 construct the URIs for all other API calls. This is the only file that is
-guaranteed to be available at the same address at all times.
-
-### Structure ###
-
-The contents of the Index is a JSON object identifying all available APIs. An
-example from a mirror server:
-
-```javascript
-{
-   "download":  "/dist/{dist}/{version}/{dist}-{version}.pgz",
-   "readme":    "/dist/{dist}/{version}/README.txt",
-   "meta":      "/dist/{dist}/{version}/META.json",
-   "dist":      "/dist/{dist}.json",
-   "extension": "/extension/{extension}.json",
-   "user":      "/user/{user}.json",
-   "tag":       "/tag/{tag}.json",
-   "stats":     "/stats/{stats}.json",
-   "mirrors":   "/meta/mirrors.json",
-   "spec":      "/meta/spec.{format}"
-}
-```
-
-PGXN API servers provide a superset of the mirror APIs; An example:
-
-```javascript
-{
-   "download":  "/dist/{dist}/{version}/{dist}-{version}.pgz",
-   "readme":    "/dist/{dist}/{version}/README.txt",
-   "meta":      "/dist/{dist}/{version}/META.json",
-   "dist":      "/dist/{dist}.json",
-   "extension": "/extension/{extension}.json",
-   "user":      "/user/{user}.json",
-   "tag":       "/tag/{tag}.json",
-   "stats":     "/stats/{stats}.json",
-   "mirrors":   "/meta/mirrors.json",
-   "spec":      "/meta/spec.{format}"
-   "htmldoc":   "/dist/{dist}/{version}/{+docpath}.html",
-   "search":    "/search/{in}/",
-   "source":    "/src/{dist}/{dist}-{version}/",
-   "userlist":   "/users/{char}.json"
-}
-```
-
-The object keys name available REST APIs. The values are
-[URI Templates](http://tools.ietf.org/html/draft-gregorio-uritemplate),
-which must be evaluated to determine the URIs to make calls to the APIs. 
-The ability to execute URI templates is crucial to the use of the PGXN API.
-Here are some available libraries
-([source](http://code.google.com/p/uri-templates/wiki/Implementations)):
-
-* [Erlang](http://tfletcher.com/dev/erlang-uri-template)
-* [Haskell](http://hackage.haskell.org/cgi-bin/hackage-scripts/package/uri-template)
-* [Java](http://www.metanotion.net/software/urlmapper/)
-[Java](http://incubator.apache.org/abdera/docs/api/org/apache/abdera/i18n/templates/Template.html)
-* [Perl](http://search.cpan.org/perldoc?URI::Template)
-* [PHP](http://pear.php.net/package/URI_Template)
-* [Python](http://code.google.com/p/uri-templates/)
-* [Ruby](https://github.com/juretta/uri-templates/)
-* [Ruby](http://addressable.rubyforge.org/)
-
-### Variables ###
-
-There are two types of variables currently used in PGXN URI templates:
-
-**Simple Expansion: `{var}`:**
-
-A simple expansion. All characters not in the unreserved set of URI characters will be URI-encoded before expansion.
-
-**Reserved Expansion: `{+var}`:**
-
-Exactly like simple expansion, except that all characters not in the set of
-unreserved or reserved characters will be encoded.
-
-Effectively, this means that a value such as `foo/bar` will be encoded by
-simple expansion as `foo%2Fbar`, while reserved expansions will be expanded as
-`foo/bar`. At of this writing, the only reserved expansion variable in use is
-`{+docpath}` in the `htmldoc` template offered by the API server. All other
-templates use simple expansion variables.
-
-### Variable Reference ###
-
-A complete list of all URI Templates used in Mirror and API Server Index document URI Templates.
-
-* **`{dist}`:** The name of a PGXN distribution.
-* **`{version}`:** A [semantic version](http://semver.org/) string.
-* **`{extension}`:** The name of a PGXN extension.
-* **`{user}`:** The nickname of a PGXN user.
-* **`{tag}`:** A tag name, or keyword.
-* **`{stats}`:** The name of a statistics file. Possible values are:
-    + "dist"
-    + "extension"
-    + "user"
-    + "tag"
-    + "summary"
-* **`{format}`:** The format of a file. Possible values are:
-    + "html"
-    + "txt"
-* **`{+docpath}`:** The path to a documentation file, minus the file name
-  suffix. That is, "foo/bar", but not "foo/bar.txt".
-* **`{in}`:** The name of a full text search index. Possible values are:
-    + docs
-    + dists
-    + extensions
-    + users
-    + tags
-* **`{char}`:** A single, lowercase ASCII character in the range of a-z.
+guaranteed to be available at the same address at all times. It's the entry
+point for all API access, and the lookup table for all other API URIs.
 
 APIs
 ----
 
-The following is a comprehensive list of all available APIs. They are named
-for their key names in the API index, and of course map to corresponding URI
-templates. Follow the link to each document to learn about additional
-parameters and the structure of the returned content.
+The following is a comprehensive list of all available APIs. Other than the
+[[index|index-api] API, all are named for index key names. Follow the link to
+each document to learn about additional parameters and the structure of the
+returned content.
 
 ### Mirror APIs ###
 
@@ -171,6 +68,7 @@ These APIs are offered by all mirror servers and API servers in the network.
 Consult the documentation for each for how the returned values may differ
 between mirror and API servers.
 
+* [[index|index-api]]: Returns a JSON lookup table for all other API URIs.
 * [[download|download-api]]: Download a distribution zip archive.
 * [[readme|readme-api]]: Returns the `README` file from a single release of a distribution.
 * [[meta|meta-api]]: Returns the `META.json` describing a single release of a distribution.
