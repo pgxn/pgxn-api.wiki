@@ -9,7 +9,7 @@ document, or "Index," at the root of the mirror server or API URL. Examples:
 
 All clients **must** access this URI before any other in order to be able to
 construct the URIs for all other API calls. This is the only file that is
-guaranteed to be available at the same address at all times.
+guaranteed to be available at the same URI at all times.
 
 Structure
 ---------
@@ -55,15 +55,15 @@ PGXN API servers provide a superset of the mirror APIs; An example:
 
 The object keys name available REST APIs. The values are
 [URI Templates](http://tools.ietf.org/html/draft-gregorio-uritemplate),
-which must be evaluated to determine the URIs to make calls to the APIs. 
-The ability to execute URI templates is crucial to the use of the PGXN API.
-Here are some available libraries
+which must be evaluated to determine the URIs to make calls to the APIs. The
+ability to execute URI templates is crucial to the use of the PGXN mirror an
+API Server APIs. Here are some available libraries
 ([source](http://code.google.com/p/uri-templates/wiki/Implementations)):
 
 * [Erlang](http://tfletcher.com/dev/erlang-uri-template)
 * [Haskell](http://hackage.haskell.org/cgi-bin/hackage-scripts/package/uri-template)
 * [Java](http://www.metanotion.net/software/urlmapper/)
-[Java](http://incubator.apache.org/abdera/docs/api/org/apache/abdera/i18n/templates/Template.html)
+* [Java](http://incubator.apache.org/abdera/docs/api/org/apache/abdera/i18n/templates/Template.html)
 * [Perl](http://search.cpan.org/perldoc?URI::Template)
 * [PHP](http://pear.php.net/package/URI_Template)
 * [Python](http://code.google.com/p/uri-templates/)
@@ -75,14 +75,12 @@ Variables
 
 There are two types of variables currently used in PGXN URI templates:
 
-**Simple Expansion: `{var}`:**
+**Simple Expansion: `{var}`:** A simple expansion. All characters not in the
+unreserved set of URI characters will be URI-encoded before expansion.
 
-A simple expansion. All characters not in the unreserved set of URI characters will be URI-encoded before expansion.
-
-**Reserved Expansion: `{+var}`:**
-
-Exactly like simple expansion, except that all characters not in the set of
-unreserved or reserved characters will be encoded.
+**Reserved Expansion: `{+var}`:** Exactly like simple expansion, except that
+all characters not in the set of unreserved or reserved characters will be
+encoded.
 
 Effectively, this means that a value such as `foo/bar` will be encoded by
 simple expansion as `foo%2Fbar`, while reserved expansions will be expanded as
@@ -94,11 +92,11 @@ templates use simple expansion variables.
 
 A complete list of all URI Templates used in Mirror and API Server Index document URI Templates.
 
-* **`{dist}`:** The name of a PGXN distribution.
-* **`{version}`:** A [semantic version](http://semver.org/) string.
-* **`{extension}`:** The name of a PGXN extension.
-* **`{user}`:** The nickname of a PGXN user.
-* **`{tag}`:** A tag name, or keyword.
+* **`{dist}`:** The lowercased name of a PGXN distribution.
+* **`{version}`:** A lowercased [semantic version](http://semver.org/) string.
+* **`{extension}`:** The lowercased name of a PGXN extension.
+* **`{user}`:** The lowercased nickname of a PGXN user.
+* **`{tag}`:** A lowercased tag name, or keyword.
 * **`{stats}`:** The name of a statistics file. Possible values are:
     + "dist"
     + "extension"
@@ -151,4 +149,3 @@ my $download_uri = $tmpl->process({
 
 Consult the documentation for each individual API for list of relevant
 template variables.
-
