@@ -54,6 +54,17 @@ construct the URIs for all other API calls. This is the only file that is
 guaranteed to be available at the same address at all times. It's the entry
 point for all API access, and the lookup table for all other API URIs.
 
+Data Types
+----------
+
+JSON responses may contain values in one or more of the following data types:
+
+* **String:** A simple string value.
+* **Date:** An string containing an [ISO-8601](http://en.wikipedia.org/wiki/ISO_8601) date in the UTC time zone, formatted as `[YYYY]-[MM]-[DD]T[hh]:[mm]:[ss]Z`. Example: `"2011-04-20T23:47:22Z"`.
+* **SemVer:** A string containing a [semantic version](http://semver.org/) string.
+* **Array:** An array of one or more other values of any kind.
+* **Object:** A list of key/value pairs, where the keys are strings and the values may be any other type.
+
 APIs
 ----
 

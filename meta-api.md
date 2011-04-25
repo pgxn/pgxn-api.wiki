@@ -30,7 +30,7 @@ few examples:
 The contents constitute a single JSON object with the following keys:
 
 * **`name`** *(String; Required):* The name of the distribution.
-* **`version`** *(String; Required):* The [semantic version](http://semver.org/) of this release of the distribution.
+* **`version`** *(SemVer; Required):* The [semantic version](http://semver.org/) of this release of the distribution.
 * **`abstract`** *(String; Required):* A brief description of the distribution.
 * **`user`** *(String; Required):* The nickname of the user who uploaded this release of the distribution.
 * **`sha1`** *(String; Required):* The SHA1 hash for the [[download|download-api]] for this release of the distribution.
@@ -42,7 +42,7 @@ The contents constitute a single JSON object with the following keys:
 * **`license`** *(String, Array, or Object; Required):* The license or licenses under which this release of the distribution is distributed. [Details](http://pgxn.org/spec#license).
 * **`maintainer`** *(String, Array; Required):* A string or array listing the maintainers of the distribution. [Details](http://pgxn.org/spec#maintainer).
 * **`provides`** *(Object; Required):* Lists the extensions provided by this release of the distribution. The object keys are the names of of the provided extensions. The values are objects containing the following keys:
-    * `version` *(String; Required):* The [semantic version](http://semver.org/) of for the extension.
+    * `version` *(SemVer; Required):* The [semantic version](http://semver.org/) of for the extension.
     * `abstract` *(String; Required):* A brief description of the provided extension.
     * `file` *(String; Optional):* The path to the file in the distribution that defines the extension.
     * `docfile` *(String; Optional):* The path to the file in the distribution containing documentation of the extension.
@@ -74,7 +74,7 @@ The API server offers the following additional keys:
     * `testing`
   There will always be at least one status. The values for each status are arrays of objects. Each object describes a release, and they are listed in the array in reverse chronological order. They supported keys are:
     * `date` *(Date, Required):* The date of the release.
-    * `version` *(String, Required):* The [semantic version](http://semver.org/) of the release.
+    * `version` *(SemVer, Required):* The [semantic version](http://semver.org/) of the release.
 * **`provides`** *(Object; Required):* In addition to the keys provided by all mirror servers, the API server adds one more:
     * `docpath` *(String; Optional):* The path to the documentation file for the extension, sans file name suffix.
 
