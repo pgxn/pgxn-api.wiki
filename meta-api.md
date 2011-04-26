@@ -76,8 +76,6 @@ which are always present):
   •  | **`releases`**       | Object   | Provides a complete history of all releases of the distribution, including those that were released after *this* release. See below.
   •  | **`provides`**       | Object   | In addition to the keys provided by all mirror servers, the API server adds one more: `docpath` *(String; Optional):* The path to the documentation file for the extension, sans file name suffix.
 
-Additional information:
-
 ### docs ###
 
 For this object the keys are paths to the documentation files sans file name
