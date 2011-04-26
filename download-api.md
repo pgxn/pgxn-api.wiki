@@ -2,7 +2,7 @@ Download API
 ============
 
 * **Name:** `download`
-* **Params:** None.
+* **Params:** None
 * **Returns:** `application/zip`
 * **URI Template Variables:** `{dist}`, `{version}`
 

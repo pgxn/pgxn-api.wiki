@@ -39,7 +39,7 @@ Example:
        "src": "rsync://master.pgxn.org/pgxn/",
        "rsync": "",
        "notes": "access via http only"
-    },
+    }
 
 **Note:** Email addresses returned by the mirrors API are obscured. The domain
 name part comes first and is separate from the username by a pipe.

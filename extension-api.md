@@ -2,7 +2,7 @@ Extension API
 =============
 
 * **Name:** `extension`
-* **Params:** None.
+* **Params:** None
 * **Returns:** `application/json`
 * **URI Template Variables:** `{extension}`
 

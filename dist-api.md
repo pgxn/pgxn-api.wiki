@@ -2,7 +2,7 @@ Distribution API
 ================
 
 * **Name:** `dist`
-* **Params:** None.
+* **Params:** None
 * **Returns:** `application/json`
 * **URI Template Variables:** `{dist}`
 

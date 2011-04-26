@@ -2,7 +2,7 @@ User API
 ========
 
 * **Name:** `user`
-* **Params:** None.
+* **Params:** None
 * **Returns:** `application/json`
 * **URI Template Variables:** `{user}`
 

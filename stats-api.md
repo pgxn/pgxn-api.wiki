@@ -2,7 +2,7 @@ Statistics API
 ==============
 
 * **Name:** `stats`
-* **Params:** None.
+* **Params:** None
 * **Returns:** `application/json`
 * **URI Template Variables:** `{stats}`
 

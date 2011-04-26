@@ -2,7 +2,7 @@ Tag API
 =======
 
 * **Name:** `tag`
-* **Params:** None.
+* **Params:** None
 * **Returns:** `application/json`
 * **URI Template Variables:** `{tag}`
 
