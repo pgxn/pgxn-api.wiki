@@ -1,10 +1,17 @@
-Getting Started
----------------
-* [[Introduction|Home]]: Definitions, data types, and response codes
-* [[index|index-api]]: Entry point for all other APIs.
-
-Mirror APIs
+Quick Links
 -----------
+
+#### Getting Started ####
+
+#### [[Introduction|Home]] ####
+
+Definitions, data types, and response codes
+
+#### [[index|index-api]] ####
+
+Entry point for all other APIs.
+
+#### Mirror APIs ####
 
 * [[download|download-api]]
 * [[readme|readme-api]]
@@ -17,8 +24,7 @@ Mirror APIs
 * [[mirrors|mirrors-api]]
 * [[spec|spec-api]]
 
-API Server APIs
----------------
+#### API Server APIs ####
 
 * [[htmldoc|htmldoc-api]]
 * [[search|search-api]]
