@@ -7,6 +7,23 @@ works, [check it out](./). This wiki, however, documents the REST API
 provided by PGXN mirrors and the PGXN API, which is itself a superset of the
 mirror API.
 
+Entry Point
+-----------
+
+The entry point for all PGXN mirrors and API Servers is the
+[[index|index-api]] at the root of the mirror server or API URL. It maps all
+other APIs to URI templates. Examples:
+
+* [PGXN Master Mirror](http://master.pgxn.org/index.json)
+* [PGXN API Server](http://api.pgxn.org/index.json)
+
+All clients **must** access this URI before any other in order to be able to
+construct the URIs for all other API calls. This is the only file that is
+guaranteed to be available at the same address at all times. It's the entry
+point for all API access, and the lookup table for all other API URIs. If you
+plan to access the PGXN API, the [[index API|index-api]] documentation is the
+first thing you should read after this introduction.
+
 Definitions
 -----------
 
@@ -38,21 +55,6 @@ server.
 or API Server. The canonical example is
 [WWW::PGXN](https://github.com/pgxn/www-pgxn), a Perl module providing
 transparent access to that API.
-
-Entry Point
------------
-
-The entry point for all PGXN mirrors and API Servers is the
-[[index|index-api]] at the root of the mirror server or API URL. It maps all
-other APIs to URI templates. Examples:
-
-* [PGXN Master Mirror](http://master.pgxn.org/index.json)
-* [PGXN API Server](http://api.pgxn.org/index.json)
-
-All clients **must** access this URI before any other in order to be able to
-construct the URIs for all other API calls. This is the only file that is
-guaranteed to be available at the same address at all times. It's the entry
-point for all API access, and the lookup table for all other API URIs.
 
 Data Types
 ----------
