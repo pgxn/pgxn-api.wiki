@@ -27,7 +27,7 @@ few examples:
 * [pair 0.1.2 META.json](http://master.pgxn.org/dist/pair/0.1.2/META.json)
 * [italian_fts 1.2.1 META.json](http://master.pgxn.org/dist/italian_fts/1.2.1/META.json)
 
-The contents constitute a single JSON object with the following keys (the "P"
+The contents constitute a single JSON object with the following keys ("P"
 column indicates keys which are always present):
 
 **P**| **Key**              | **Type**              | **Description**
@@ -58,21 +58,75 @@ returned by a mirror. Some examples:
 * [pair 0.1.2 META.json](http://api.pgxn.org/dist/pair/0.1.2/META.json)
 * [italian_fts 1.2.1 META.json](http://api.pgxn.org/dist/italian_fts/1.2.1/META.json)
 
-The API server offers the following additional keys:
+The API server offers the following additional keys("P" column indicates keys
+which are always present):
 
-* **`docs`** *(Object; Required):* An object describing documentation files found in this release of the distribution. They keys are paths to the documentation files sans file name suffix. The values are objects containing the following keys:
-    * `title` *(String; Required):* The title of the documentation.
-    * `abstract` *(String; Optional):* A brief description of the documentation. Provided when a documentation file corresponds to a provided extension name.
-* **`special_files`** *(Array; Required):* Lists the paths to special files in the distribution, such as `Changes`, `README`, `INSTALL`, `License`, and others.
-* **`releases`** *(Object; Required):*  Provides a complete history of all releases of the distribution, including those that were released after *this* release. They keys are release statuses:
-    * `stable`
-    * `unstable`
-    * `testing`
-  There will always be at least one status. The values for each status are arrays of objects. Each object describes a release, and they are listed in the array in reverse chronological order. They supported keys are:
-    * `date` *(Date, Required):* The date of the release.
-    * `version` *(SemVer, Required):* The [semantic version](http://semver.org/) of the release.
-* **`provides`** *(Object; Required):* In addition to the keys provided by all mirror servers, the API server adds one more:
-    * `docpath` *(String; Optional):* The path to the documentation file for the extension, sans file name suffix.
+**P**| **Key**              | **Type** | **Description**
+-----|----------------------|----------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  •  | **`docs`**           | Object   | An object describing documentation files found in this release of the distribution. See below
+  •  | **`special_files`**  | Array    | Lists the paths to special files in the distribution, such as `Changes`, `README`, `INSTALL`, `License`, and others.
+  •  | **`releases`**       | Object   | Provides a complete history of all releases of the distribution, including those that were released after *this* release. See below.
+  •  | **`provides`**       | Object   | In addition to the keys provided by all mirror servers, the API server adds one more: `docpath` *(String; Optional):* The path to the documentation file for the extension, sans file name suffix.
+
+### `docs` ###
+
+For this object the keys are paths to the documentation files sans file name
+suffix. The values are objects containing the following keys:
+
+* `title` *(String; Required):* The title of the documentation.
+* `abstract` *(String; Optional):* A brief description of the documentation.
+  Provided when a documentation file corresponds to a provided extension name.
+
+Example:
+
+    "docs": {
+       "README": {
+          "title": "pair 0.1.2"
+       },
+       "doc/pair": {
+          "abstract": "A key/value pair data type",
+          "title": "pair 0.1.2"
+       }
+    }
+
+### `releases` ###
+
+This object provides a complete history of all releases of the distribution,
+including those that were released after *this* release. They keys are release
+statuses:
+
+* `stable`
+* `unstable`
+* `testing`
+
+There will always be at least one status. The values for each status are
+arrays of objects. Each object describes a release, and they are listed in the
+array in reverse chronological order. They supported keys are:
+
+* `date` *(Date, Required):* The date of the release.
+* `version` *(SemVer, Required):* The [semantic version](http://semver.org/)
+  of the release.
+
+Example:
+
+    "releases": {
+       "stable": [
+          {
+             "date": "2011-04-20T23:47:22Z",
+             "version": "0.1.2"
+          },
+          {
+             "date": "2010-10-29T22:44:42Z",
+             "version": "0.1.1"
+          },
+       ],
+       "testing": [
+          {
+             "date": "2010-10-19T03:59:54Z",
+             "version": "0.1.0"
+          }
+       ]
+    }
 
 Perl Example
 ------------
