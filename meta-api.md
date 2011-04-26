@@ -66,7 +66,7 @@ returned by a mirror. Some examples:
 * [pair 0.1.2 META.json](http://api.pgxn.org/dist/pair/0.1.2/META.json)
 * [italian_fts 1.2.1 META.json](http://api.pgxn.org/dist/italian_fts/1.2.1/META.json)
 
-The API server offers the following additional keys("P" column indicates keys
+The API server offers the following additional keys ("P" column indicates keys
 which are always present):
 
 **P**| **Key**              | **Type** | **Description**
@@ -79,11 +79,13 @@ which are always present):
 ### docs ###
 
 For this object the keys are paths to the documentation files sans file name
-suffix. The values are objects containing the following keys:
+suffix. The values are objects containing the following keys ("P" column
+indicates keys which are always present):
 
-* `title` *(String; Required):* The title of the documentation.
-* `abstract` *(String; Optional):* A brief description of the documentation.
-  Provided when a documentation file corresponds to a provided extension name.
+**P**| **Key**        | **Type**  | **Description**
+-----|----------------|-----------|------------------------------------------------------------------------------------------------------------------------
+  •  | **`title`**    | String    | The title of the documentation.
+     | **`abstract`** | String    | A brief description of the documentation. Provided when a documentation file corresponds to a provided extension name.
 
 Example:
 
@@ -111,9 +113,10 @@ There will always be at least one status. The values for each status are
 arrays of objects. Each object describes a release, and they are listed in the
 array in reverse chronological order. They supported keys are:
 
-* `date` *(Date, Required):* The date of the release.
-* `version` *(SemVer, Required):* The [semantic version](http://semver.org/)
-  of the release.
+ **Key**        | **Type**  | **Description**
+----------------|-----------|-----------------------------------------------------------
+ **`date`**     | Date      | The date of the release.
+ **`version`**  | SemVer    | The [semantic version](http://semver.org/) of the release.
 
 Example:
 
