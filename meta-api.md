@@ -41,12 +41,20 @@ column indicates keys which are always present):
   •  | **`release_status`** | String                | The status of this release of the distribution. Maybe one of: `stable`, `testing`, `unstable`.
   •  | **`license`**        | String, Array, Object | The license or licenses under which this release of the distribution is distributed. [Details](http://pgxn.org/spec#license).
   •  | **`maintainer`**     | String, Array         | A string or array listing the maintainers of the distribution. [Details](http://pgxn.org/spec#maintainer).
-     | **`provides`**       | Object                | Lists the extensions provided by this release of the distribution. [Details](http://pgxn.org/spec#provides).
+  •  | **`provides`**       | Object                | Lists the extensions provided by this release of the distribution. [Details](http://pgxn.org/spec#provides).
      | **`description`**    | String                | A longer description of the distribution.
      | **`tags`**           | Array                 | Lists one or more tags (keywords) for the distribution.
      | **`prereqs`**        | Object                | Lists the names and minimum versions of prerequisite extensions for the configuration, building, testing, and running of the extensions in the distribution. [Details](http://pgxn.org/spec#Prereq.Spec).
      | **`resources`**      | Object                | Lists online resources related to the distribution, such as source code repositories and bug tracking systems. [Details](http://pgxn.org/spec#resources).
      | **`no_index`**       | Object                | Lists files and directories that should not be indexed. [Details](http://pgxn.org/spec#no_index).
+
+Refer to the [PGXN Meta Spec](http://pgxn.org/spec/) for details on all of
+these values. This `META.json` file differs from that mandated to be included
+in the distribution files by in the following ways:
+
+* Has the additional `user`, `sha1`, and `date` keys.
+* Does not have the `generated_by` or `meta-spec` keys.
+* Guaranteed to have the `provides` key.
 
 API Server Structure
 --------------------
@@ -68,7 +76,9 @@ which are always present):
   •  | **`releases`**       | Object   | Provides a complete history of all releases of the distribution, including those that were released after *this* release. See below.
   •  | **`provides`**       | Object   | In addition to the keys provided by all mirror servers, the API server adds one more: `docpath` *(String; Optional):* The path to the documentation file for the extension, sans file name suffix.
 
-### `docs` ###
+Additional information:
+
+### docs ###
 
 For this object the keys are paths to the documentation files sans file name
 suffix. The values are objects containing the following keys:
@@ -89,7 +99,7 @@ Example:
        }
     }
 
-### `releases` ###
+### releases ###
 
 This object provides a complete history of all releases of the distribution,
 including those that were released after *this* release. They keys are release
