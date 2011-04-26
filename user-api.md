@@ -7,7 +7,7 @@ User API
 * **URI Template Variables:** `{user}`
 
 Returns JSON describing all distribution releases made by a user. This method
-requires that the user's nickname name be known; if no user exists with the
+requires that the user's nickname be known; if no user exists with the
 specified nickname, a 404 response will be returned.
 
 Mirror API Structure
@@ -115,5 +115,3 @@ my $req  = HTTP::Tiny->new;
 my $res  = $req->get($uri);
 my $dist = decode_json $res->{content};
 ```
-
-    
