@@ -40,7 +40,7 @@ this documentation, it will be assumed that all mirror servers provide the
 same API. The master mirror therefore will not be mentioned again.
 
 **API Server:** As PGXN mirror that provides a superset of the mirror API, and
-is powerd by [PGXN::API](./), the code managed in this GitHub repository.
+is powered by [PGXN::API](./), the code managed in this GitHub repository.
 This wiki documents the API it provides.
 
 **PGXN Site:** A simple Web server that displays the contents of the a PGXN
@@ -116,3 +116,22 @@ requests:
 * **404**: Not found.
 * **503**: Service unavailable: Try again later.
 * **500**: Internal server error: Try again later.
+
+Headers
+-------
+
+PGXN API servers provide a special HTTP header not provided by mirror servers.
+The header is `X-PGXN-API-Version` and identifies the release of
+[PGXN::API](./) that's serving the API:
+
+    > curl -I http://api.pgxn.org/
+    HTTP/1.1 200 OK
+    Date: Wed, 27 Apr 2011 00:00:39 GMT
+    Content-Type: text/html; charset=utf-8
+    Content-Length: 679
+    Last-Modified: Mon, 25 Apr 2011 18:15:31 GMT
+    X-PGXN-API-Version: v0.12.5
+
+Use this header to distinguish API servers from mirror servers. In the future
+it may be used to ascertain what API features are available, although it should
+not be necessary, since all APIs are identified by the [[index API|index-api]].
