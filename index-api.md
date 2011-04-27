@@ -19,7 +19,7 @@ example from a mirror server:
 
 ```javascript
 {
-   "download":  "/dist/{dist}/{version}/{dist}-{version}.pgz",
+   "download":  "/dist/{dist}/{version}/{dist}-{version}.zip",
    "readme":    "/dist/{dist}/{version}/README.txt",
    "meta":      "/dist/{dist}/{version}/META.json",
    "dist":      "/dist/{dist}.json",
@@ -36,7 +36,7 @@ PGXN API servers provide a superset of the mirror APIs; An example:
 
 ```javascript
 {
-   "download":  "/dist/{dist}/{version}/{dist}-{version}.pgz",
+   "download":  "/dist/{dist}/{version}/{dist}-{version}.zip",
    "readme":    "/dist/{dist}/{version}/README.txt",
    "meta":      "/dist/{dist}/{version}/META.json",
    "dist":      "/dist/{dist}.json",
