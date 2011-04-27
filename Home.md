@@ -121,8 +121,9 @@ Headers
 -------
 
 PGXN API servers provide a special HTTP header not provided by mirror servers.
-The header is `X-PGXN-API-Version` and identifies the release of
-[PGXN::API](./) that's serving the API:
+The header is `X-PGXN-API-Version` and identifies the
+[semantic version](http://semver.org/) of the release of [PGXN::API](./)
+that's serving the API:
 
     > curl -I http://api.pgxn.org/
     HTTP/1.1 200 OK
