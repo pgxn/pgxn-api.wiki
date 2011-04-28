@@ -2,7 +2,6 @@ Statistics API
 ==============
 
 * **Name:** `stats`
-* **Params:** None
 * **Returns:** `application/json`
 * **URI Template Variables:** `{stats}`
 * **Availability:** Mirror Server, API Server

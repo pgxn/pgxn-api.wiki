@@ -2,7 +2,6 @@ HTML Doc API
 ============
 
 * **Name:** `htmldoc`
-* **Params:** None
 * **Returns:** `text/html; charset=utf-8`
 * **URI Template Variables:** `{dist}`, `{version}`, `{+docpath}`
 * **Availability:** API Server

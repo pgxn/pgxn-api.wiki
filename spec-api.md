@@ -2,7 +2,6 @@ Meta Spec API
 =============
 
 * **Name:** `spec`
-* **Params:** None
 * **Returns:** `text/plain; charset=utf-8`
 * **URI Template Variables:** `{format}`
 * **Availability:** Mirror Server, API Server

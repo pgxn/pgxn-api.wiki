@@ -2,7 +2,6 @@ Distribution API
 ================
 
 * **Name:** `dist`
-* **Params:** None
 * **Returns:** `application/json`
 * **URI Template Variables:** `{dist}`
 * **Availability:** Mirror Server, API Server

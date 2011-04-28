@@ -2,7 +2,6 @@ Extension API
 =============
 
 * **Name:** `extension`
-* **Params:** None
 * **Returns:** `application/json`
 * **URI Template Variables:** `{extension}`
 * **Availability:** Mirror Server, API Server

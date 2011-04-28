@@ -2,7 +2,6 @@ Tag API
 =======
 
 * **Name:** `tag`
-* **Params:** None
 * **Returns:** `application/json`
 * **URI Template Variables:** `{tag}`
 * **Availability:** Mirror Server, API Server

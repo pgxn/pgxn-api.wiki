@@ -2,7 +2,6 @@ README API
 ==========
 
 * **Name:** `readme`
-* **Params:** None
 * **Returns:** `text/plain; charset=utf-8`
 * **URI Template Variables:** `{dist}`, `{version}`
 * **Availability:** Mirror Server, API Server

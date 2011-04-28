@@ -2,7 +2,6 @@ Meta API
 ========
 
 * **Name:** `meta`
-* **Params:** None
 * **Returns:** `application/json`
 * **URI Template Variables:** `{dist}`, `{version}`
 * **Availability:** Mirror Server, API Server

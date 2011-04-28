@@ -2,7 +2,6 @@ User API
 ========
 
 * **Name:** `user`
-* **Params:** None
 * **Returns:** `application/json`
 * **URI Template Variables:** `{user}`
 * **Availability:** Mirror Server, API Server
