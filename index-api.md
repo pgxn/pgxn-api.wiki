@@ -66,6 +66,7 @@ API Server APIs. Here are some available libraries
 * [Java](http://incubator.apache.org/abdera/docs/api/org/apache/abdera/i18n/templates/Template.html)
 * [Perl](http://search.cpan.org/perldoc?URI::Template)
 * [PHP](http://pear.php.net/package/URI_Template)
+* [Python](http://pypi.python.org/pypi/uri/)
 * [Python](http://code.google.com/p/uri-templates/)
 * [Ruby](https://github.com/juretta/uri-templates/)
 * [Ruby](http://addressable.rubyforge.org/)
