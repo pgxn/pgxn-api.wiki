@@ -52,7 +52,7 @@ specified by the `{in}` UIR template variable as follows:
 
  **Index**        | **Fields**
 ------------------|-------------------------------------------
- **`docs`**       | title, abstract, body dist
+ **`docs`**       | title, abstract, body, dist
  **`dists`**      | dist, abstract, description, readme, tags
  **`extensions`** | extension, abstract
  **`users`**      | user, name, details
