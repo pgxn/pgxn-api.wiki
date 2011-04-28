@@ -37,7 +37,29 @@ Query Syntax
 
 Search queries are free-form but support a few operators.
 
-TBD.
+* Boolean operators `AND`, `OR`, and `AND NOT`.
+* Logical groups, delimited by parentheses.  
+* Phrases, delimited by double quotes.
+* Prepended `+` (plus) and `-` (minus) to require or prevent a match against a
+  word, phrase, or parenthetical group.
+* Search a single field with `fieldname:termtext` or `fieldname:(foo bar)`.
+
+Without operators, multiple search terms are `OR`ed together. So a search for
+"foo bar" is the same as "foo OR bar".
+
+The fields available for targeted searching are specific to the type of index
+specified by the `{in}` UIR template variable as follows:
+
+ **Index**        | **Fields**
+------------------|-------------------------------------------
+ **`docs`**       | title, abstract, body dist
+ **`dists`**      | dist, abstract, description, readme tags
+ **`extensions`** | extension, abstract
+ **`users`**      | user, name, details
+ **`tags`**       | tag
+
+By default, if no field is specified in the search query, all fields are
+searched.
 
 Result Structure
 ----------------
@@ -65,17 +87,16 @@ examples:
 * [Search for "test" in "tags"](http://api.pgxn.org/search/tags?q=test)
 * [Search for "david" in "users"](http://api.pgxn.org/search/users?q=david)
 
-Docs Hits
----------
+### Docs Hits ###
 
 Each hit when when searching the `docs` index reflects a single documentation
-file that matched the search query. The hit objects contain the following
-keys:
+file from the latest release of a distribution. The hit objects contain the
+following keys:
 
  **Key**         | **Type** | **Description**
 -----------------|----------|----------------------------------------------------------------------------------
  **`title`**     | String   | The title of the document
- **`excerpt`**   | String   | An excerpt from the document highlight matched terms in `<strong>` elements.
+ **`excerpt`**   | String   | An excerpt from the document highlighting matched terms in `<strong>` elements.
  **`abstract`**  | String   | A short description of the extension documented, if any.
  **`dist`**      | String   | The name of the distribution in which the document is found.
  **`version`**   | SemVer   | The version of the distribution release in which the document is found.
@@ -84,14 +105,55 @@ keys:
  **`user`**      | String   | The nickname of the user who uploaded this release of the distribution.
  **`user_name`** | String   | The full name of the user who uploaded this release of the distribution.
 
-Dists Hits
------------
+### Dists Hits ###
 
-Extensions Hits
-----------------
+Each hit when when searching the `dists` index reflects the latest release of
+a single distribution. The hit objects contain the following keys:
 
-Users Hits
-----------
+ **Key**         | **Type** | **Description**
+-----------------|----------|--------------------------------------------------------------------------
+ **`dist`**      | String   | The name of the distribution.
+ **`version`**   | SemVer   | The version of the distribution release.
+ **`excerpt`**   | String   | An excerpt from the distribution `README` highlighting matched terms.
+ **`abstract`**  | String   | A short description of the distribution.
+ **`date`**      | Date     | The date the release was uploaded to PGXN.
+ **`user`**      | String   | The nickname of the user who uploaded this release of the distribution.
+ **`user_name`** | String   | The full name of the user who uploaded this release of the distribution.
 
-Tags Hits
----------
+### Extensions Hits ###
+
+Each hit when when searching the `extensions` index reflects the latest
+release of a single extension. The hit objects contain the following keys:
+
+ **Key**         | **Type** | **Description**
+-----------------|----------|---------------------------------------------------------------------------------------------
+ **`extension`** | String   | The name of the extension.
+ **`excerpt`**   | String   | An excerpt from the extension abstract highlighting matched terms.
+ **`abstract`**  | String   | A short description of the extension.
+ **`dist`**      | String   | The name of the distribution in which the extension was last released.
+ **`version`**   | SemVer   | The version of the distribution release.
+ **`docpath`**   | String   | The path to the extension documentation in the distribution release, sans file name suffix.
+ **`date`**      | Date     | The date the release was uploaded to PGXN.
+ **`user`**      | String   | The nickname of the user who uploaded this release.
+ **`user_name`** | String   | The full name of the user who uploaded this release.
+
+### Users Hits ###
+
+Each hit when when searching the `users` index reflects a registered PGXN
+user. The hit objects contain the following keys:
+
+ **Key**       | **Type** | **Description**
+---------------|----------|----------------------------------------------------------------
+ **`user`**    | String   | The nickname of the user.
+ **`name`**    | String   | The full name of the user.
+ **`excerpt`** | String   | An excerpt from the user's details highlighting matched terms.
+ **`uri`**     | String   | The user's URI, if any.
+
+### Tags Hits ###
+
+Each hit when when searching the `tags` index reflects a single tag. The hit
+objects contain the following keys:
+
+ **Key**    | **Type** | **Description**
+------------|----------|----------------------------
+ **`tag`**  | String   | The tag.
