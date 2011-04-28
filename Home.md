@@ -4,7 +4,8 @@ The PGXN API
 PGXN is a set of infrastructure tools for creating and managing a lightweight,
 distributed network of source code releases. It's modeled on Perl's
 [CPAN](http://cpan.org/) and was originally designed for distributing
-[PostgreSQL](http://postgresql.org/) extensions.
+[PostgreSQL](http://postgresql.org/) extensions on
+[pgxn.org](http://pgxn.org/).
 
 This GitHub repository contains the source code for the [PGXN
 API](http://api.pgxn.org). If you're interested in the details of how it
@@ -22,8 +23,8 @@ how to find, download, and verify it.
 
 PGXN API servers provide a superset of that functionality. They serve all the
 same APIs, though many of them are augmented with additional data. But they
-also provide additional APIs not supported by mirrors, including a
-[[full-text search|search-api]]. This API is most useful for building web
+also provide additional APIs not supported by mirrors, including a [[full-text
+search|search-api]]. The API server API is most useful for building web
 applications on PGXN, such as the canonical [PGXN site](http://pgxn.org/),
 which is just a thin wrapper around the API.
 
