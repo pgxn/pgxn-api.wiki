@@ -49,7 +49,7 @@ PGXN API servers provide a superset of the mirror APIs; An example:
    "htmldoc":   "/dist/{dist}/{version}/{+docpath}.html",
    "search":    "/search/{in}/",
    "source":    "/src/{dist}/{dist}-{version}/",
-   "userlist":   "/users/{char}.json"
+   "userlist":   "/users/{letter}.json"
 }
 ```
 
@@ -114,7 +114,7 @@ A complete list of all URI Templates used in Mirror and API Server Index documen
     + extensions
     + users
     + tags
-* **`{char}`:** A single, lowercase ASCII character in the range of a-z.
+* **`{letter}`:** A single, lowercase ASCII character in the range of a-z.
 
 Example
 -------
