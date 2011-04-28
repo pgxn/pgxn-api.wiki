@@ -1,11 +1,35 @@
 The PGXN API
 ============
 
+PGXN is a set of infrastructure tools for creating and managing a lightweight,
+distributed network of source code releases. It's modeled on Perl's
+[CPAN](http://cpan.org/) and was originally designed for distributing
+[PostgreSQL](http://postgresql.org/) extensions.
+
 This GitHub repository contains the source code for the [PGXN
 API](http://api.pgxn.org). If you're interested in the details of how it
-works, [check it out](./). This wiki, however, documents the REST API
-provided by PGXN mirrors and the PGXN API, which is itself a superset of the
-mirror API.
+works, [check it out](./). This wiki, however, documents the REST API provided
+by the API and by PGXN mirror servers.
+
+Introduction
+------------
+
+Because PGXN distributes metadata to all mirrors in the form of
+[JSON](http://json.org/) files, every mirror in the network functions as a
+lightweight API server. Most of what an API client may want can be found on
+mirrors, including information about the latest release of an extension and
+how to find, download, and verify it.
+
+PGXN API servers provide a superset of that functionality. They serve all the
+same APIs, though many of them are augmented with additional data. But they
+also provide additional APIs not supported by mirrors, including a
+[[full-text search|search-api]]. This API is most useful for building web
+applications on PGXN, such as the canonical [PGXN site](http://pgxn.org/),
+which is just a thin wrapper around the API.
+
+If you're interested in hacking against the mirror or API server APIs, you've
+come to the right place. This wiki is the central repository documenting these
+APIs and how to use them.
 
 Entry Point
 -----------

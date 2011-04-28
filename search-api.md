@@ -29,7 +29,7 @@ URL encoded GET query string ("R" column indicates required parameters):
      | **`l`**   | Number   |       50    | Query results limit.
 
 The offset may be any positive integer and defaults to 0. The limit may be any
-positive integer between 1 and 1024. Defaults to 50 wen not specified, and
+positive integer between 1 and 1024. Defaults to 50 when not specified, and
 reverts to 50 when any non-supported value is passed.
 
 Query Syntax
