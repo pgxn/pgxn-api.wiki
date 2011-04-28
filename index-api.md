@@ -49,7 +49,7 @@ PGXN API servers provide a superset of the mirror APIs; An example:
    "stats":      "/stats/{stats}.json",
    "tag":        "/tag/{tag}.json",
    "user":       "/user/{user}.json",
-   "userlist":   "/users/{char}.json"
+   "userlist":   "/users/{letter}.json"
 }
 ```
 
