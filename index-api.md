@@ -36,20 +36,20 @@ PGXN API servers provide a superset of the mirror APIs; An example:
 
 ```javascript
 {
-   "download":  "/dist/{dist}/{version}/{dist}-{version}.zip",
-   "readme":    "/dist/{dist}/{version}/README.txt",
-   "meta":      "/dist/{dist}/{version}/META.json",
-   "dist":      "/dist/{dist}.json",
-   "extension": "/extension/{extension}.json",
-   "user":      "/user/{user}.json",
-   "tag":       "/tag/{tag}.json",
-   "stats":     "/stats/{stats}.json",
-   "mirrors":   "/meta/mirrors.json",
-   "spec":      "/meta/spec.{format}"
-   "htmldoc":   "/dist/{dist}/{version}/{+docpath}.html",
-   "search":    "/search/{in}/",
-   "source":    "/src/{dist}/{dist}-{version}/",
-   "userlist":   "/users/{letter}.json"
+   "dist":       "/dist/{dist}.json",
+   "download":   "/dist/{dist}/{version}/{dist}-{version}.zip",
+   "extension":  "/extension/{extension}.json",
+   "htmldoc":    "/dist/{dist}/{version}/{+docpath}.html",
+   "meta":       "/dist/{dist}/{version}/META.json",
+   "mirrors":    "/meta/mirrors.json",
+   "readme":     "/dist/{dist}/{version}/README.txt",
+   "search":     "/search/{in}/",
+   "source":     "/src/{dist}/{dist}-{version}/",
+   "spec":       "/meta/spec.{format}",
+   "stats":      "/stats/{stats}.json",
+   "tag":        "/tag/{tag}.json",
+   "user":       "/user/{user}.json",
+   "userlist":   "/users/{char}.json"
 }
 ```
 
@@ -66,6 +66,7 @@ API Server APIs. Here are some available libraries
 * [Java](http://incubator.apache.org/abdera/docs/api/org/apache/abdera/i18n/templates/Template.html)
 * [Perl](http://search.cpan.org/perldoc?URI::Template)
 * [PHP](http://pear.php.net/package/URI_Template)
+* [Python](http://pypi.python.org/pypi/uri/)
 * [Python](http://code.google.com/p/uri-templates/)
 * [Ruby](https://github.com/juretta/uri-templates/)
 * [Ruby](http://addressable.rubyforge.org/)
