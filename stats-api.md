@@ -5,6 +5,7 @@ Statistics API
 * **Params:** None
 * **Returns:** `application/json`
 * **URI Template Variables:** `{stats}`
+* **Availability:** Mirror Server, API Server
 
 Returns JSON containing PGXN statistics. There are a number of different
 statistics available, specified via the `{stats}` URI Template variable. The

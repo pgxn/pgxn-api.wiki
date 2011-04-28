@@ -5,6 +5,7 @@ Meta API
 * **Params:** None
 * **Returns:** `application/json`
 * **URI Template Variables:** `{dist}`, `{version}`
+* **Availability:** Mirror Server, API Server
 
 Returns JSON describing a single release of a distribution. This method
 requires that the distribution name and version be known; these values can be

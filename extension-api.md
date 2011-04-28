@@ -5,6 +5,7 @@ Extension API
 * **Params:** None
 * **Returns:** `application/json`
 * **URI Template Variables:** `{extension}`
+* **Availability:** Mirror Server, API Server
 
 Returns JSON describing all distribution releases providing an extension. This
 method requires that the extension name be known; if no extension exists with

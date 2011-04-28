@@ -5,6 +5,7 @@ Mirrors API
 * **Params:** None
 * **Returns:** `application/json`
 * **URI Template Variables:** None
+* **Availability:** Mirror Server, API Server
 
 Returns JSON describing all registered network mirror servers. An example:
 

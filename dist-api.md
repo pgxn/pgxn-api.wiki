@@ -5,6 +5,7 @@ Distribution API
 * **Params:** None
 * **Returns:** `application/json`
 * **URI Template Variables:** `{dist}`
+* **Availability:** Mirror Server, API Server
 
 Returns JSON describing all releases of a distribution. This method requires
 that the distribution name be known; if no distribution exists with the

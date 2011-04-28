@@ -5,6 +5,7 @@ User API
 * **Params:** None
 * **Returns:** `application/json`
 * **URI Template Variables:** `{user}`
+* **Availability:** Mirror Server, API Server
 
 Returns JSON describing all distribution releases made by a user. This method
 requires that the user's nickname be known; if no user exists with the

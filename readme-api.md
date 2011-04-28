@@ -5,6 +5,7 @@ README API
 * **Params:** None
 * **Returns:** `text/plain; charset=utf-8`
 * **URI Template Variables:** `{dist}`, `{version}`
+* **Availability:** Mirror Server, API Server
 
 Returns the contents of the `README` file for a distribution, if there is one.
 This method requires that the distribution name and version be known; these

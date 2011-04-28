@@ -5,6 +5,7 @@ Meta Spec API
 * **Params:** None
 * **Returns:** `text/plain; charset=utf-8`
 * **URI Template Variables:** `{format}`
+* **Availability:** Mirror Server, API Server
 
 Returns the contents of the version of the PGXN Meta Spec used by the network.
 This document describes the data that must and can be included in the

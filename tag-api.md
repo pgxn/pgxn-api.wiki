@@ -5,6 +5,7 @@ Tag API
 * **Params:** None
 * **Returns:** `application/json`
 * **URI Template Variables:** `{tag}`
+* **Availability:** Mirror Server, API Server
 
 Returns JSON describing all distribution releases associated with a tag. Tags
 are simple text strings optionally provided as metadata by distribution
