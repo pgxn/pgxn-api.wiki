@@ -28,18 +28,20 @@ keys:
 
 Example:
 
-    {
-       "uri": "http://pgxn.depesz.com/",
-       "frequency": "every 6 hours",
-       "location": "Nürnberg, Germany",
-       "organization": "depesz Software Hubert Lubaczewski",
-       "timezone": "CEST",
-       "email": "depesz.com|web_pgxn",
-       "bandwidth": "100Mbps",
-       "src": "rsync://master.pgxn.org/pgxn/",
-       "rsync": "",
-       "notes": "access via http only"
-    }
+```javascript
+{
+   "uri": "http://pgxn.depesz.com/",
+   "frequency": "every 6 hours",
+   "location": "Nürnberg, Germany",
+   "organization": "depesz Software Hubert Lubaczewski",
+   "timezone": "CEST",
+   "email": "depesz.com|web_pgxn",
+   "bandwidth": "100Mbps",
+   "src": "rsync://master.pgxn.org/pgxn/",
+   "rsync": "",
+   "notes": "access via http only"
+}
+```
 
 **Note:** Email addresses returned by the mirrors API are obscured. The domain
 name part comes first and is separate from the username by a pipe.

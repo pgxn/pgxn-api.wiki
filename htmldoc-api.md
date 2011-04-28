@@ -13,28 +13,32 @@ via the [[dist API|dist-api]] and the [[meta API|meta-api]] provided by an API
 server (but not by a mirror server). Those APIs will contain a `docs` key that
 looks something like:
 
-    "docs": {
-       "README": {
-          "title": "pair 0.1.2"
-       },
-       "doc/pair": {
-          "abstract": "A key/value pair data type",
-          "title": "pair 0.1.2"
-       }
-    }
+```javascript
+"docs": {
+   "README": {
+      "title": "pair 0.1.2"
+   },
+   "doc/pair": {
+      "abstract": "A key/value pair data type",
+      "title": "pair 0.1.2"
+   }
+}
+```
 
 The keys are the values to use for the `{+docpath}` variable. Similar data may
 be available under the `provides` key, e.g.:
 
-    "provides": {
-       "pair": {
-          "abstract": "A key/value pair data type",
-          "docfile": "doc/pair.md",
-          "docpath": "doc/pair",
-          "file": "sql/pair.sql",
-          "version": "0.1.2"
-       }
-    }
+```javascript
+"provides": {
+   "pair": {
+      "abstract": "A key/value pair data type",
+      "docfile": "doc/pair.md",
+      "docpath": "doc/pair",
+      "file": "sql/pair.sql",
+      "version": "0.1.2"
+   }
+}
+```
 
 Here it's the `docpath` key that provides the needed value.
 
@@ -68,49 +72,51 @@ Here's how those same files are used on the main PGXN site by
 
 Here's how the HTML served by the API is structured:
 
-    <div id="pgxndoc">
-      <div id="pgxntoc">
-        <h3>Contents</h3>
-        <ul class="pgxntocroot">
-          <li><a href="#pair.0.1.2">pair 0.1.2</a>
-            <ul>
-              <li><a href="#Synopsis">Synopsis</a></li>
-              <li><a href="#Description">Description</a></li>
-              <li><a href="#Author">Author</a></li></ul></li>
-        </ul>
-      </div>
-      <div id="pgxnbod">
-    <h1 id="pair.0.1.2">pair 0.1.2</h1>
+```html
+<div id="pgxndoc">
+  <div id="pgxntoc">
+    <h3>Contents</h3>
+    <ul class="pgxntocroot">
+      <li><a href="#pair.0.1.2">pair 0.1.2</a>
+        <ul>
+          <li><a href="#Synopsis">Synopsis</a></li>
+          <li><a href="#Description">Description</a></li>
+          <li><a href="#Author">Author</a></li></ul></li>
+    </ul>
+  </div>
+  <div id="pgxnbod">
+<h1 id="pair.0.1.2">pair 0.1.2</h1>
 
-    <h2 id="Synopsis">Synopsis</h2>
+<h2 id="Synopsis">Synopsis</h2>
 
-    <pre><code>% CREATE EXTENSION pair;
-    CREATE EXTENSION
+<pre><code>% CREATE EXTENSION pair;
+CREATE EXTENSION
 
-    % SELECT pair('foo', 'bar');
-        pair    
-    ------------
-     (foo,bar)
+% SELECT pair('foo', 'bar');
+    pair    
+------------
+ (foo,bar)
 
-     % SELECT 'foo' ~&gt; 'bar';
-         pair    
-     ------------
-      (foo,bar)
-    </code></pre>
+ % SELECT 'foo' ~&gt; 'bar';
+     pair    
+ ------------
+  (foo,bar)
+</code></pre>
 
-    <h2 id="Description">Description</h2>
+<h2 id="Description">Description</h2>
 
-    <p>This library contains a single PostgreSQL extension, a key/value pair data
-    type called <code>pair</code>, along with a convenience function for constructing
-    key/value pairs. It's just a simple thing, really: a two-value composite type
-    that can store any type of value in its slots, which are named "k" and "v".</p>
+<p>This library contains a single PostgreSQL extension, a key/value pair data
+type called <code>pair</code>, along with a convenience function for constructing
+key/value pairs. It's just a simple thing, really: a two-value composite type
+that can store any type of value in its slots, which are named "k" and "v".</p>
 
-    <h2 id="Author">Author</h2>
+<h2 id="Author">Author</h2>
 
-    <p><a href="http://justatheory.com/">David E. Wheeler</a></p>
+<p><a href="http://justatheory.com/">David E. Wheeler</a></p>
 
-      </div>
-    </div>
+  </div>
+</div>
+```
 
 Department of Sanitation
 ------------------------

@@ -47,20 +47,22 @@ values. The keys provided by *those* objects are as follows:
 
 Example:
 
-    "releases": {
-       "italian_fts": {
-          "stable": [
-             {"version": "1.2.1", "date": "2011-04-25T03:40:23Z"},
-             {"version": "1.2.0", "date": "2011-04-23T21:26:08Z"}
-          ]
-       },
-       "pgmp": {
-          "testing": [
-             {"version": "1.0.0b3", "date": "2011-04-22T20:15:25Z"},
-             {"version": "1.0.0b2", "date": "2011-04-21T22:44:48Z"}
-          ]
-       }
-    }
+```javascript
+"releases": {
+   "italian_fts": {
+      "stable": [
+         {"version": "1.2.1", "date": "2011-04-25T03:40:23Z"},
+         {"version": "1.2.0", "date": "2011-04-23T21:26:08Z"}
+      ]
+   },
+   "pgmp": {
+      "testing": [
+         {"version": "1.0.0b3", "date": "2011-04-22T20:15:25Z"},
+         {"version": "1.0.0b2", "date": "2011-04-21T22:44:48Z"}
+      ]
+   }
+}
+```
 
 API Server Structure
 ====================
@@ -80,22 +82,24 @@ The following key will be added to the object describing a distribution:
 
 Example:
 
-    "releases": {
-       "italian_fts": {
-          "abstract": "Italian full-text search dictionary",
-          "stable": [
-             {"version": "1.2.1", "date": "2011-04-25T03:40:23Z"},
-             {"version": "1.2.0", "date": "2011-04-23T21:26:08Z"}
-          ]
-       },
-       "pgmp": {
-          "abstract": "PostgreSQL Multiple Precision Arithmetic extension",
-          "testing": [
-             {"version": "1.0.0b3", "date": "2011-04-22T20:15:25Z"},
-             {"version": "1.0.0b2", "date": "2011-04-21T22:44:48Z"}
-          ]
-       }
-    }
+```javascript
+"releases": {
+   "italian_fts": {
+      "abstract": "Italian full-text search dictionary",
+      "stable": [
+         {"version": "1.2.1", "date": "2011-04-25T03:40:23Z"},
+         {"version": "1.2.0", "date": "2011-04-23T21:26:08Z"}
+      ]
+   },
+   "pgmp": {
+      "abstract": "PostgreSQL Multiple Precision Arithmetic extension",
+      "testing": [
+         {"version": "1.0.0b3", "date": "2011-04-22T20:15:25Z"},
+         {"version": "1.0.0b2", "date": "2011-04-21T22:44:48Z"}
+      ]
+   }
+}
+```
 
 Perl Example
 ------------

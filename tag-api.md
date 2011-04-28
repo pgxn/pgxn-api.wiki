@@ -41,19 +41,21 @@ for values. The keys provided by *those* objects are as follows:
 
 Example:
 
-    "releases": {
-       "pg_french_datatypes": {
-          "stable": [
-             {"version": "0.1.1", "date": "2011-01-30T16:51:16Z"}
-          ]
-       },
-       "pgmp": {
-          "testing": [
-             {"version": "1.0.0b3", "date": "2011-04-22T20:15:25Z"},
-             {"version": "1.0.0b2", "date": "2011-04-21T22:44:48Z"}
-          ]
-       }
-    }
+```javascript
+"releases": {
+   "pg_french_datatypes": {
+      "stable": [
+         {"version": "0.1.1", "date": "2011-01-30T16:51:16Z"}
+      ]
+   },
+   "pgmp": {
+      "testing": [
+         {"version": "1.0.0b3", "date": "2011-04-22T20:15:25Z"},
+         {"version": "1.0.0b2", "date": "2011-04-21T22:44:48Z"}
+      ]
+   }
+}
+```
 
 API Server Structure
 ====================
@@ -73,21 +75,23 @@ The following key will be added to the object describing a distribution:
 
 Example:
 
-    "releases": {
-       "pg_french_datatypes": {
-          "abstract": "french-centric data type",
-          "stable": [
-             {"version": "0.1.1", "date": "2011-01-30T16:51:16Z"}
-          ]
-       },
-       "pgmp": {
-          "abstract": "PostgreSQL Multiple Precision Arithmetic extension",
-          "testing": [
-             {"version": "1.0.0b3", "date": "2011-04-22T20:15:25Z"},
-             {"version": "1.0.0b2", "date": "2011-04-21T22:44:48Z"}
-          ]
-       }
-    }
+```javascript
+"releases": {
+   "pg_french_datatypes": {
+      "abstract": "french-centric data type",
+      "stable": [
+         {"version": "0.1.1", "date": "2011-01-30T16:51:16Z"}
+      ]
+   },
+   "pgmp": {
+      "abstract": "PostgreSQL Multiple Precision Arithmetic extension",
+      "testing": [
+         {"version": "1.0.0b3", "date": "2011-04-22T20:15:25Z"},
+         {"version": "1.0.0b2", "date": "2011-04-21T22:44:48Z"}
+      ]
+   }
+}
+```
 
 Perl Example
 ------------

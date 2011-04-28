@@ -29,24 +29,26 @@ the [[user API|user-api]]'s `{user}` URI template variable.
 
 Example:
 
-    [
-       {
-          "name": "Alexey Klyukin",
-          "user": "alexk"
-       },
-       {
-          "name": "Álvaro Herrera",
-          "user": "alvherre"
-       },
-       {
-          "name": "Andrew Dunstan",
-          "user": "andrew"
-       },
-       {
-          "name": "Marcel Asio",
-          "user": "asio"
-       }
-    ]
+```javascript
+[
+   {
+      "name": "Alexey Klyukin",
+      "user": "alexk"
+   },
+   {
+      "name": "Álvaro Herrera",
+      "user": "alvherre"
+   },
+   {
+      "name": "Andrew Dunstan",
+      "user": "andrew"
+   },
+   {
+      "name": "Marcel Asio",
+      "user": "asio"
+   }
+]
+```
 
 Perl Example
 ------------

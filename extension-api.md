@@ -45,11 +45,13 @@ following keys:
 
 Example:
 
-    "stable": {
-       "dist": "pair",
-       "version": "0.1.2",
-       "sha1": "9988d7adb056b11f8576db44cca30f88a08bd652"
-    },
+```javascript
+"stable": {
+   "dist": "pair",
+   "version": "0.1.2",
+   "sha1": "9988d7adb056b11f8576db44cca30f88a08bd652"
+},
+```
 
 ### versions ###
 
@@ -68,17 +70,19 @@ the following keys:
 
 Example:
 
-    "versions": {
-       "0.1.2": [
-          { "dist": "pair", "version": "0.1.2" }
-       ],
-       "0.1.1": [
-          { "dist": "pair", "version": "0.1.1" }
-       ],
-       "0.1.0": [
-          { "dist": "pair", "version": "0.1.0" }
-       ]
-    }
+```javascript
+"versions": {
+   "0.1.2": [
+      { "dist": "pair", "version": "0.1.2" }
+   ],
+   "0.1.1": [
+      { "dist": "pair", "version": "0.1.1" }
+   ],
+   "0.1.0": [
+      { "dist": "pair", "version": "0.1.0" }
+   ]
+}
+```
 
 API Server Structure
 --------------------
@@ -103,13 +107,15 @@ The `stable` object may have the following additional keys:
 
 Example:
 
-    "stable": {
-       "abstract": "A key/value pair data type",
-       "dist": "pair",
-       "docpath": "doc/pair",
-       "sha1": "9988d7adb056b11f8576db44cca30f88a08bd652",
-       "version": "0.1.2"
-    }
+```javascript
+"stable": {
+   "abstract": "A key/value pair data type",
+   "dist": "pair",
+   "docpath": "doc/pair",
+   "sha1": "9988d7adb056b11f8576db44cca30f88a08bd652",
+   "version": "0.1.2"
+}
+```
 
 ### versions ###
 
@@ -122,29 +128,31 @@ following additional key:
 
 Example:
 
-    "versions": {
-       "0.1.0": [
-          {
-             "date": "2010-10-19T03:59:54Z",
-             "dist": "pair",
-             "version": "0.1.0"
-          }
-       ],
-       "0.1.1": [
-          {
-             "date": "2010-10-29T22:44:42Z",
-             "dist": "pair",
-             "version": "0.1.1"
-          }
-       ],
-       "0.1.2": [
-          {
-             "date": "2011-04-20T23:47:22Z",
-             "dist": "pair",
-             "version": "0.1.2"
-          }
-       ]
-    }
+```javascript
+"versions": {
+   "0.1.0": [
+      {
+         "date": "2010-10-19T03:59:54Z",
+         "dist": "pair",
+         "version": "0.1.0"
+      }
+   ],
+   "0.1.1": [
+      {
+         "date": "2010-10-29T22:44:42Z",
+         "dist": "pair",
+         "version": "0.1.1"
+      }
+   ],
+   "0.1.2": [
+      {
+         "date": "2011-04-20T23:47:22Z",
+         "dist": "pair",
+         "version": "0.1.2"
+      }
+   ]
+}
+```
 
 Perl Example
 ------------

@@ -47,24 +47,26 @@ array in reverse chronological order. They supported keys are:
 
 Example:
 
-    "releases": {
-       "stable": [
-          {
-             "date": "2011-04-20T23:47:22Z",
-             "version": "0.1.2"
-          },
-          {
-             "date": "2010-10-29T22:44:42Z",
-             "version": "0.1.1"
-          },
-       ],
-       "testing": [
-          {
-             "date": "2010-10-19T03:59:54Z",
-             "version": "0.1.0"
-          }
-       ]
-    }
+```javascript
+"releases": {
+   "stable": [
+      {
+         "date": "2011-04-20T23:47:22Z",
+         "version": "0.1.2"
+      },
+      {
+         "date": "2010-10-29T22:44:42Z",
+         "version": "0.1.1"
+      },
+   ],
+   "testing": [
+      {
+         "date": "2010-10-19T03:59:54Z",
+         "version": "0.1.0"
+      }
+   ]
+}
+```
 
 API Server Structure
 --------------------
