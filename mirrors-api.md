@@ -1,7 +1,7 @@
 Mirrors API
 ===========
 
-* **Name:** `m rrors`
+* **Name:** `mirrors`
 * **Returns:** `application/json`
 * **URI Template Variables:** None
 * **Availability:** Mirror Server, API Server
