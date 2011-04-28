@@ -32,7 +32,7 @@ my $uri = $tmpl->process({
 });
 
 my $req  = HTTP::Tiny->new;
-my $res  = $req->get($uri);
+my $res  = $req->get('http://master.pgxn.org' . $uri);
 my $file = 'pair-1.1.0.zip';
 
 open my $fh, '>:raw', $file or die "Cannot open $file: $!\n";

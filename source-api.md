@@ -43,3 +43,24 @@ rather than execution. The rules for what files are changed to be served as
 
 If you notice any other files serving executable media types that should not,
 please [file a bug report](./issues).
+
+Perl Example
+------------
+
+Assuming you have retrieved the JSON document from the [[index API|index-api]]
+and stored the data in the `$table` hash, you can fetch the HTML listing the
+contents of version 1.1.0 of the "pair" distribution like so:
+
+```perl
+use URI::Template;
+use HTTP::Tiny;
+my $tmpl = URI::Template->new($table->{source});
+my $uri = $tmpl->process({
+    dist    => 'pair',
+    version => '1.1.0',
+});
+
+my $req  = HTTP::Tiny->new;
+my $res  = $req->get('http://api.pgxn.org' . $uri);
+say $res->{content};
+```

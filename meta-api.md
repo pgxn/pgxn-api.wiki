@@ -157,6 +157,6 @@ my $uri = $tmpl->process({
 });
 
 my $req  = HTTP::Tiny->new;
-my $res  = $req->get($uri);
+my $res  = $req->get('http://master.pgxn.org' . $uri);
 my $meta = decode_json $res->{content};
 ```

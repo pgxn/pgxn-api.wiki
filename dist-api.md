@@ -91,6 +91,6 @@ my $tmpl = URI::Template->new($table->{dist});
 my $uri = $tmpl->process({ dist => 'pair' });
 
 my $req  = HTTP::Tiny->new;
-my $res  = $req->get($uri);
+my $res  = $req->get('http://master.pgxn.org' . $uri);
 my $dist = decode_json $res->{content};
 ```

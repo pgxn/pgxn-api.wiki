@@ -31,6 +31,6 @@ my $tmpl = URI::Template->new($table->{spec});
 my $uri = $tmpl->process({ format => 'txt' });
 
 my $req  = HTTP::Tiny->new;
-my $res  = $req->get($uri);
+my $res  = $req->get('http://master.pgxn.org' . $uri);
 say $res->{content};
 ```

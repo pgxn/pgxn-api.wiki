@@ -135,3 +135,22 @@ contains a single JSON object with the following keys:
  **`users`**      | Number   | A count of all users registered with the network.
  **`tags`**       | Number   | A count of all tags used by distributions on the network.
  **`mirrors`**    | Number   | A count of all registered network mirrors.
+
+Perl Example
+------------
+
+Assuming you have retrieved the JSON document from the [[index API|index-api]]
+and stored the data in the `$table` hash, you can fetch the `dist` stats JSON
+like so:
+
+```perl
+use URI::Template;
+use HTTP::Tiny;
+use JSON;
+my $tmpl = URI::Template->new($table->{stats});
+my $uri = $tmpl->process({ stats => 'dists' });
+
+my $req  = HTTP::Tiny->new;
+my $res  = $req->get('http://master.pgxn.org' . $uri);
+my $dist = decode_json $res->{content};
+```

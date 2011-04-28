@@ -123,3 +123,27 @@ attributes (`id`, `class`). The document is then written out with the table
 of contents. It should then be safe to use on any web site and styled as
 you see fit using CSS to markup the table of contents and limit the effects
 only to the document by scoping CSS rules under `#pgxndoc`.
+
+
+Perl Example
+------------
+
+Assuming you have retrieved the JSON document from the [[index API|index-api]]
+and stored the data in the `$table` hash, you can fetch and parse the
+`docs/html/mpq` documentation in distribution "pgmp" version 1.0.0b3 from an
+API server like so:
+
+```perl
+use URI::Template;
+use HTTP::Tiny;
+my $tmpl = URI::Template->new($table->{htmldoc});
+my $uri = $tmpl->process({
+    dist    => 'pgmp',
+    version => '1.0.0b3',
+    docpath => 'docs/html/mpq',
+});
+
+my $req  = HTTP::Tiny->new;
+my $res  = $req->get('http://api.pgxn.org' . $uri);
+say $res->{content};
+```

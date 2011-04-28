@@ -59,6 +59,6 @@ my $tmpl = URI::Template->new($table->{mirrors});
 my $uri = $tmpl->process;
 
 my $req  = HTTP::Tiny->new;
-my $res  = $req->get($uri);
+my $res  = $req->get('http://master.pgxn.org' . $uri);
 my $dist = decode_json $res->{content};
 ```

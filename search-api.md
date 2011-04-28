@@ -157,3 +157,24 @@ objects contain the following keys:
  **Key**    | **Type** | **Description**
 ------------|----------|----------------------------
  **`tag`**  | String   | The tag.
+
+Perl Example
+------------
+
+Assuming you have retrieved the JSON document from the [[index API|index-api]]
+and stored the data in the `$table` hash, you can fetch the JSON results
+for a documentation search for the string "test" like so:
+
+
+```perl
+use URI::Template;
+use HTTP::Tiny;
+use JSON;
+my $tmpl = URI::Template->new('http://api.pgxn.org' . $table->{search});
+my $uri = $tmpl->process({ in => 'docs' });
+$uri->query_form({ q => 'test' });
+
+my $req  = HTTP::Tiny->new;
+my $res  = $req->get($uri);
+my $dist = decode_json $res->{content};
+```

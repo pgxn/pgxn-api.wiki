@@ -112,6 +112,6 @@ my $tmpl = URI::Template->new($table->{user});
 my $uri = $tmpl->process({ user => 'theory' });
 
 my $req  = HTTP::Tiny->new;
-my $res  = $req->get($uri);
+my $res  = $req->get('http://master.pgxn.org' . $uri);
 my $dist = decode_json $res->{content};
 ```

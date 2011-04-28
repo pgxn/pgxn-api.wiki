@@ -47,3 +47,22 @@ Example:
           "user": "asio"
        }
     ]
+
+Perl Example
+------------
+
+Assuming you have retrieved the JSON document from the [[index API|index-api]]
+and stored the data in the `$table` hash, you can fetch the JSON listing all
+users whose nicknames start with "a" like so:
+
+```perl
+use URI::Template;
+use HTTP::Tiny;
+use JSON;
+my $tmpl = URI::Template->new($table->{userlist});
+my $uri = $tmpl->process({ letter => 'a' });
+
+my $req  = HTTP::Tiny->new;
+my $res  = $req->get('http://api.pgxn.org' . $uri);
+my $dist = decode_json $res->{content};
+```
