@@ -2,7 +2,7 @@ Terminology
 ===========
 
 Some of the terms used in the documentation. If you notice any others and
-don't know what they mean, please file a [ticket](./issues).
+don't know what they mean, please file a [ticket](../issues).
 
 **Mirror:** A PGXN mirror server. There may be any number of mirrors, each one
 providing HTTP access to the network contents, which are `rsync`ed from the

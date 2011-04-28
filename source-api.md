@@ -42,7 +42,7 @@ rather than execution. The rules for what files are changed to be served as
     * `.swf`
 
 If you notice any other files serving executable media types that should not,
-please [file a bug report](./issues).
+please [file a bug report](../issues).
 
 Perl Example
 ------------
