@@ -1,15 +1,13 @@
 Quick Links
 -----------
 
-### Getting Started ###
+### Basics ###
 
-### [[Introduction|Home]] ###
-
-Definitions, data types, and response codes
-
-### [[index|index-api]] ###
-
-Entry point for all other APIs.
+* [[Introduction|Home]]
+* [[Terminology|terminology]]
+* [[Data Types|data-types]]
+* [[Status Codes|status-codes]]
+* [[index|index-api]]
 
 ### Mirror APIs ###
 
