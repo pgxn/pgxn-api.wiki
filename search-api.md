@@ -87,6 +87,7 @@ examples:
 * [Search for "integer" in "extensions"](http://api.pgxn.org/search/extensions?q=integer)
 * [Search for "test" in "tags"](http://api.pgxn.org/search/tags?q=test)
 * [Search for "david" in "users"](http://api.pgxn.org/search/users?q=david)
+* [Search for "user:theory" in "dists"](http://api.pgxn.org/search/dists?q=user:theory)
 
 ### Docs Hits ###
 
