@@ -52,10 +52,10 @@ The fields available for targeted searching are specific to the type of index
 specified by the `{in}` UIR template variable as follows:
 
  **Index**        | **Fields**
-------------------|-------------------------------------------
- **`docs`**       | title, abstract, body, dist
- **`dists`**      | dist, abstract, description, readme, tags
- **`extensions`** | extension, abstract
+------------------|------------------------------------------------------------
+ **`docs`**       | title, abstract, body, dist, user, user_name
+ **`dists`**      | dist, abstract, description, readme, tags, user, user_name
+ **`extensions`** | extension, abstract, user, user_name
  **`users`**      | user, name, details
  **`tags`**       | tag
 
