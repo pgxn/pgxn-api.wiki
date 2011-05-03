@@ -19,15 +19,15 @@ template variable, which may be any one of the following values:
 Parameters
 ----------
 
-The API supports the following parameters, which must be submitted via a
-URL encoded GET query string ("R" column indicates required parameters):
+In addition to the [[JSONP]] parameter supported by all the JSON-returning
+APIs, the search API supports the following parameters. Each must be submitted
+via a URL-encoded GET query string ("R" column indicates required parameters):
 
 **R**| **Param**     | **Type** | **Default** |**Description**
 -----|---------------|----------|-------------|------------------------------------------------------
-  •  | **`q`**       | String   |             | The search query.
-     | **`o`**       | Number   |        0    | Query results offset.
-     | **`l`**       | Number   |       50    | Query results limit.
-     | **`jsonp`**   | String   |             | A [JSONP](http://en.wikipedia.org/wiki/JSONP) prefix.
+  •  | **`q`** | String   |             | The search query.
+     | **`o`** | Number   |        0    | Query results offset.
+     | **`l`** | Number   |       50    | Query results limit.
 
 The offset may be any positive integer and defaults to 0. The limit may be any
 positive integer between 1 and 1024. Defaults to 50 when not specified, and
