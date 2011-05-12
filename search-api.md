@@ -19,9 +19,10 @@ template variable, which may be any one of the following values:
 Parameters
 ----------
 
-In addition to the [[JSONP]] parameter supported by all the JSON-returning
-APIs, the search API supports the following parameters. Each must be submitted
-via a URL-encoded GET query string ("R" column indicates required parameters):
+In addition to the [[JSONP]] `callback` parameter supported by all the
+JSON-returning APIs, the search API supports the following parameters. Each
+must be submitted via a URL-encoded GET query string ("R" column indicates
+required parameters):
 
 **R**| **Param**     | **Type** | **Default** |**Description**
 -----|---------------|----------|-------------|------------------------------------------------------

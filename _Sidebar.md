@@ -8,7 +8,7 @@ Quick Links
 * [[Data Types|data-types]]
 * [[Status Codes|status-codes]]
 * [[index|index-api]]
-* [[JSONP|JSONP]]
+* [[JSONP Callbacks|JSONP]]
 
 ### Mirror APIs ###
 
