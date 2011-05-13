@@ -45,22 +45,23 @@ on your blog. You might do something like this:
 
 ```javascript
 function pgxn_distros(data) {
-    document.write('<h2>Recent PGXN Releases</h2>');
-    document.write('<ul>');
+    document.write('<dl>');
     for (dist in data.releases) {
         document.write(
-            '<li><a href=http://pgxn.org/dist/' + dist +
-            '>' + dist + '</a></li>'
+            '<dt><a href=http://pgxn.org/dist/' + dist +
+            '>' + dist + '</a></dt>' +
+            '<dd>' + data.releases[dist].abstract + '</dd>'
         );
     }
-    document.write('</ul>');
+    document.write('</dl>');
 }
 ```
 
 And then to use it, it's just:
 
 ```html
-<script	type="text/javascript"
+<h2>Recent PGXN Releases</h2>
+<script type="text/javascript"
          src="http://api.pgxn.org/user/theory.json?callback=pgxn_distros">
 </script>
 ```
