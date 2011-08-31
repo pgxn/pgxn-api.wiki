@@ -2,7 +2,7 @@ Data Types
 ==========
 
 Each API returns the body with its data type specified in the `Content-Type`
-HTTP header. Aside from the API Server's [[source API|source-api], all should
+HTTP header. Aside from the API Server's [[source API|source-api]], all should
 return a consistent type. The supported types are:
 
 * `text/plain`
