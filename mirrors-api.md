@@ -8,7 +8,7 @@ Mirrors API
 
 Returns JSON describing all registered network mirror servers. An example:
 
-* [mirrors.json](http://master.pgxn.org/meta/mirrors.json)
+* [mirrors.json](https://master.pgxn.org/meta/mirrors.json)
 
 The contents constitute a single JSON array of objects with the following
 keys:
@@ -61,6 +61,6 @@ my $tmpl = URI::Template->new($table->{mirrors});
 my $uri = $tmpl->process;
 
 my $req  = HTTP::Tiny->new;
-my $res  = $req->get('http://master.pgxn.org' . $uri);
+my $res  = $req->get('https://master.pgxn.org' . $uri);
 my $dist = decode_json $res->{content};
 ```

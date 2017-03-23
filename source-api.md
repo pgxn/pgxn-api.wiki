@@ -12,9 +12,9 @@ detail. This API, unlike the others, is designed primarily for use in a
 browser, for users who want to look at a distribution's contents without
 having to download and unzip it themselves. Some examples:
 
-* [italian_fts 1.2.1](http://api.pgxn.org/src/italian_fts/italian_fts-1.2.1/)
-* [pair 0.1.2](http://api.pgxn.org/src/pair/pair-0.1.2/)
-* [semver 0.2.1](http://api.pgxn.org/src/semver/semver-0.2.1/)
+* [italian_fts 1.2.1](https://api.pgxn.org/src/italian_fts/italian_fts-1.2.1/)
+* [pair 0.1.2](https://api.pgxn.org/src/pair/pair-0.1.2/)
+* [semver 0.2.1](https://api.pgxn.org/src/semver/semver-0.2.1/)
 
 Media Types
 -----------
@@ -61,6 +61,6 @@ my $uri = $tmpl->process({
 });
 
 my $req  = HTTP::Tiny->new;
-my $res  = $req->get('http://api.pgxn.org' . $uri);
+my $res  = $req->get('https://api.pgxn.org' . $uri);
 say $res->{content};
 ```

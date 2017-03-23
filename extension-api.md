@@ -16,9 +16,9 @@ Mirror API Structure
 The structure of this JSON file on mirror servers is quite simple. A few
 examples:
 
-* [countnulls.json](http://master.pgxn.org/extension/countnulls.json)
-* [pair.json](http://master.pgxn.org/extension/pair.json)
-* [pgmp.json](http://master.pgxn.org/extension/pgmp.json)
+* [countnulls.json](https://master.pgxn.org/extension/countnulls.json)
+* [pair.json](https://master.pgxn.org/extension/pair.json)
+* [pgmp.json](https://master.pgxn.org/extension/pgmp.json)
 
 The contents constitute a single JSON object with the following keys:
 
@@ -90,9 +90,9 @@ API Server Structure
 The data provided by this API by the API server is a superset of that provided
 by the Mirror API. Some examples:
 
-* [countnulls.json](http://api.pgxn.org/extension/countnulls.json)
-* [pair.json](http://api.pgxn.org/extension/pair.json)
-* [pgmp.json](http://api.pgxn.org/extension/pgmp.json)
+* [countnulls.json](https://api.pgxn.org/extension/countnulls.json)
+* [pair.json](https://api.pgxn.org/extension/pair.json)
+* [pgmp.json](https://api.pgxn.org/extension/pgmp.json)
 
 The difference are as follows:
 
@@ -169,7 +169,7 @@ my $tmpl = URI::Template->new($table->{extension});
 my $uri = $tmpl->process({ extension => 'pair' });
 
 my $req  = HTTP::Tiny->new;
-my $res  = $req->get('http://master.pgxn.org' . $uri);
+my $res  = $req->get('https://master.pgxn.org' . $uri);
 my $dist = decode_json $res->{content};
 ```
 

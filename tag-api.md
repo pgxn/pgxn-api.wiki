@@ -16,9 +16,9 @@ Mirror API Structure
 The structure of this JSON file on mirror servers provides the tag name and
 list of distribution releases. A few examples:
 
-* [datatype.json](http://master.pgxn.org/tag/datatype.json)
-* [integer.json](http://master.pgxn.org/tag/integer.json)
-* [key value.json](http://master.pgxn.org/tag/key%20value.json)
+* [datatype.json](https://master.pgxn.org/tag/datatype.json)
+* [integer.json](https://master.pgxn.org/tag/integer.json)
+* [key value.json](https://master.pgxn.org/tag/key%20value.json)
 
 The contents constitute a single JSON object with the following keys:
 
@@ -63,9 +63,9 @@ API Server Structure
 The data provided by the API Server implementation of this method is identical
 to that provided by Mirror API with one addition. Some examples:
 
-* [datatype.json](http://api.pgxn.org/tag/datatype.json)
-* [integer.json](http://api.pgxn.org/tag/integer.json)
-* [key value.json](http://api.pgxn.org/tag/key%20value.json)
+* [datatype.json](https://api.pgxn.org/tag/datatype.json)
+* [integer.json](https://api.pgxn.org/tag/integer.json)
+* [key value.json](https://api.pgxn.org/tag/key%20value.json)
 
 The following key will be added to the object describing a distribution:
 
@@ -108,6 +108,6 @@ my $tmpl = URI::Template->new($table->{tag});
 my $uri = $tmpl->process({ tag => 'key value' });
 
 my $req  = HTTP::Tiny->new;
-my $res  = $req->get('http://master.pgxn.org' . $uri);
+my $res  = $req->get('https://master.pgxn.org' . $uri);
 my $dist = decode_json $res->{content};
 ```

@@ -81,14 +81,14 @@ The contents of the `hits` array is a list of objects, the structure of which
 varies depending on the value of the `{in}` URI template variable. A few
 examples:
 
-* [Search for "test" in "docs"](http://api.pgxn.org/search/docs?q=test)
-* [Search for "test" in "docs" with offset 1](http://api.pgxn.org/search/docs?q=test&o=1)
-* [Search for "test" in "docs" with limit 1](http://api.pgxn.org/search/docs?q=test&l=1)
-* [Search for "test" in "dists"](http://api.pgxn.org/search/dists?q=test)
-* [Search for "integer" in "extensions"](http://api.pgxn.org/search/extensions?q=integer)
-* [Search for "test" in "tags"](http://api.pgxn.org/search/tags?q=test)
-* [Search for "david" in "users"](http://api.pgxn.org/search/users?q=david)
-* [Search for "user:theory" in "dists"](http://api.pgxn.org/search/dists?q=user:theory)
+* [Search for "test" in "docs"](https://api.pgxn.org/search/docs?q=test)
+* [Search for "test" in "docs" with offset 1](https://api.pgxn.org/search/docs?q=test&o=1)
+* [Search for "test" in "docs" with limit 1](https://api.pgxn.org/search/docs?q=test&l=1)
+* [Search for "test" in "dists"](https://api.pgxn.org/search/dists?q=test)
+* [Search for "integer" in "extensions"](https://api.pgxn.org/search/extensions?q=integer)
+* [Search for "test" in "tags"](https://api.pgxn.org/search/tags?q=test)
+* [Search for "david" in "users"](https://api.pgxn.org/search/users?q=david)
+* [Search for "user:theory" in "dists"](https://api.pgxn.org/search/dists?q=user:theory)
 
 ### Docs Hits ###
 
@@ -173,7 +173,7 @@ for a documentation search for the string "test" like so:
 use URI::Template;
 use HTTP::Tiny;
 use JSON;
-my $tmpl = URI::Template->new('http://api.pgxn.org' . $table->{search});
+my $tmpl = URI::Template->new('https://api.pgxn.org' . $table->{search});
 my $uri = $tmpl->process({ in => 'docs' });
 $uri->query_form({ q => 'test' });
 

@@ -17,9 +17,9 @@ The structure of this JSON file on mirror servers provides biographical and
 contact information for the user, as well as a list of distributions, if any.
 A few examples:
 
-* [theory.json](http://master.pgxn.org/user/theory.json)
-* [piro.json](http://master.pgxn.org/user/piro.json)
-* [jberkus.json](http://master.pgxn.org/user/jberkus.json)
+* [theory.json](https://master.pgxn.org/user/theory.json)
+* [piro.json](https://master.pgxn.org/user/piro.json)
+* [jberkus.json](https://master.pgxn.org/user/jberkus.json)
 
 The contents constitute a single JSON object with the following keys ("P"
 column indicates keys which are always present):
@@ -70,9 +70,9 @@ API Server Structure
 The data provided by the API Server implementation of this method is identical
 to that provided by Mirror API with one addition. Some examples:
 
-* [theory.json](http://api.pgxn.org/user/theory.json)
-* [piro.json](http://api.pgxn.org/user/piro.json)
-* [jberkus.json](http://api.pgxn.org/user/jberkus.json)
+* [theory.json](https://api.pgxn.org/user/theory.json)
+* [piro.json](https://api.pgxn.org/user/piro.json)
+* [jberkus.json](https://api.pgxn.org/user/jberkus.json)
 
 The following key will be added to the object describing a distribution:
 
@@ -116,6 +116,6 @@ my $tmpl = URI::Template->new($table->{user});
 my $uri = $tmpl->process({ user => 'theory' });
 
 my $req  = HTTP::Tiny->new;
-my $res  = $req->get('http://master.pgxn.org' . $uri);
+my $res  = $req->get('https://master.pgxn.org' . $uri);
 my $dist = decode_json $res->{content};
 ```

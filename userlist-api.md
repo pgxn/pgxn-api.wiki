@@ -65,6 +65,6 @@ my $tmpl = URI::Template->new($table->{userlist});
 my $uri = $tmpl->process({ letter => 'a' });
 
 my $req  = HTTP::Tiny->new;
-my $res  = $req->get('http://api.pgxn.org' . $uri);
+my $res  = $req->get('https://api.pgxn.org' . $uri);
 my $dist = decode_json $res->{content};
 ```

@@ -22,7 +22,7 @@ This wiki documents the API it provides.
 
 **PGXN Site:** A simple Web server that displays the contents of the a PGXN
 network by accesing an API Server and presenting them in a web browser. The
-canonical PGXN site is [pgxn.org](http://pgxn.org/).
+canonical PGXN site is [pgxn.org](https://pgxn.org/).
 
 **Index:** The root `index.json` file on mirror and PGXN API servers. This
 document contains a JSON object listing all of the APIs available on the

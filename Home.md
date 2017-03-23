@@ -5,10 +5,10 @@ PGXN is a set of infrastructure tools for creating and managing a lightweight,
 distributed network of source code releases. It's modeled on Perl's
 [CPAN](http://cpan.org/) and was originally designed for distributing
 [PostgreSQL](http://postgresql.org/) extensions on
-[pgxn.org](http://pgxn.org/).
+[pgxn.org](https://pgxn.org/).
 
 This GitHub repository contains the source code for the [PGXN
-API](http://api.pgxn.org). If you're interested in the details of how it
+API](https://api.pgxn.org). If you're interested in the details of how it
 works, [check it out](./). This wiki, however, documents the REST API provided
 by the API and by PGXN mirror servers.
 
@@ -25,7 +25,7 @@ PGXN API servers provide a superset of that functionality. They serve all the
 same APIs, though many of them are augmented with additional data. But they
 also provide additional APIs not supported by mirrors, including a [[full-text
 search|search-api]]. The API server API is most useful for building web
-applications on PGXN, such as the canonical [PGXN site](http://pgxn.org/),
+applications on PGXN, such as the canonical [PGXN site](https://pgxn.org/),
 which is just a thin wrapper around the API.
 
 If you're interested in hacking against the mirror or API server APIs, you've
@@ -39,8 +39,8 @@ The entry point for all PGXN mirrors and API Servers is the
 [[index|index-api]] at the root of the mirror server or API URL. It maps all
 other APIs to URI templates. Examples:
 
-* [PGXN Master Mirror](http://master.pgxn.org/index.json)
-* [PGXN API Server](http://api.pgxn.org/index.json)
+* [PGXN Master Mirror](https://master.pgxn.org/index.json)
+* [PGXN API Server](https://api.pgxn.org/index.json)
 
 All clients **must** access this URI before any other in order to be able to
 construct the URIs for all other API calls. This is the only file that is
@@ -73,7 +73,7 @@ between mirror and API servers.
 * [[tag|tag-api]]: Returns JSON listing all distributions releases tagged with a specific tag.
 * [[stats|stats-api]]: Returns JSON with statistics on objects managed on the network.
 * [[mirrors|mirrors-api]]: Returns JSON listing all public mirrors in the network.
-* [[spec|spec-api]]: Returns a plain text document documenting the latest version of the [PGXN Meta Spec](http://pgxn.org/spec/) supported by the network.
+* [[spec|spec-api]]: Returns a plain text document documenting the latest version of the [PGXN Meta Spec](https://pgxn.org/spec/) supported by the network.
 
 ### API Server APIs ###
 

@@ -9,8 +9,8 @@ Meta Spec API
 Returns the contents of the version of the PGXN Meta Spec used by the network.
 This document describes the data that must and can be included in the
 `META.json` files in releases uploaded to the network. The canonical copy may
-be found [here](http://master.pgxn.org/meta/spec.txt); an HTML rendition is
-published [here](http://pgxn.org/spec/).
+be found [here](https://master.pgxn.org/meta/spec.txt); an HTML rendition is
+published [here](https://pgxn.org/spec/).
 
 The single URI template variable is `{spec}`. It may have one of two values:
 
@@ -31,6 +31,6 @@ my $tmpl = URI::Template->new($table->{spec});
 my $uri = $tmpl->process({ format => 'txt' });
 
 my $req  = HTTP::Tiny->new;
-my $res  = $req->get('http://master.pgxn.org' . $uri);
+my $res  = $req->get('https://master.pgxn.org' . $uri);
 say $res->{content};
 ```

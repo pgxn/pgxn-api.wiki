@@ -4,8 +4,8 @@ Index API
 The The entry point for all PGXN mirrors and API Servers is the `index.json`
 document, or "Index," at the root of the mirror server or API URL. Examples:
 
-* [PGXN Master Mirror](http://master.pgxn.org/index.json)
-* [PGXN API Server](http://api.pgxn.org/index.json)
+* [PGXN Master Mirror](https://master.pgxn.org/index.json)
+* [PGXN API Server](https://api.pgxn.org/index.json)
 
 All clients **must** access this URI before any other in order to be able to
 construct the URIs for all other API calls. This is the only file that is
@@ -129,7 +129,7 @@ use URI;
 use JSON;
 
 my $req = HTTP::Tiny->new;
-my $url = URI->new('http://api.pgxn.org/index.json');
+my $url = URI->new('https://api.pgxn.org/index.json');
 my $res = $req->get($url);
 die "Request for $url failed: $res->{status}: $res->{reason}\n"
     unless $res->{success};

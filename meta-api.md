@@ -20,12 +20,12 @@ Mirror API Structure
 --------------------
 
 The structure of this JSON file on mirror servers is similar to that defined
-by the [PGXN Meta Spec](http://pgxn.org/spec/), though with some variation. A
+by the [PGXN Meta Spec](https://pgxn.org/spec/), though with some variation. A
 few examples:
 
-* [pgTAP 0.25.0 META.json](http://master.pgxn.org/dist/pgtap/0.25.0/META.json)
-* [pair 0.1.2 META.json](http://master.pgxn.org/dist/pair/0.1.2/META.json)
-* [italian_fts 1.2.1 META.json](http://master.pgxn.org/dist/italian_fts/1.2.1/META.json)
+* [pgTAP 0.25.0 META.json](https://master.pgxn.org/dist/pgtap/0.25.0/META.json)
+* [pair 0.1.2 META.json](https://master.pgxn.org/dist/pair/0.1.2/META.json)
+* [italian_fts 1.2.1 META.json](https://master.pgxn.org/dist/italian_fts/1.2.1/META.json)
 
 The contents constitute a single JSON object with the following keys ("P"
 column indicates keys which are always present):
@@ -39,16 +39,16 @@ column indicates keys which are always present):
   •  | **`sha1`**           | String                | The SHA1 hash for the [[download|download-api]] for this release of the distribution.
   •  | **`date`**           | Date                  | The date the release was uploaded to PGXN.
   •  | **`release_status`** | String                | The status of this release of the distribution. Maybe one of: `stable`, `testing`, `unstable`.
-  •  | **`license`**        | String, Array, Object | The license or licenses under which this release of the distribution is distributed. [Details](http://pgxn.org/spec#license).
-  •  | **`maintainer`**     | String, Array         | A string or array listing the maintainers of the distribution. [Details](http://pgxn.org/spec#maintainer).
-  •  | **`provides`**       | Object                | Lists the extensions provided by this release of the distribution. [Details](http://pgxn.org/spec#provides).
+  •  | **`license`**        | String, Array, Object | The license or licenses under which this release of the distribution is distributed. [Details](https://pgxn.org/spec#license).
+  •  | **`maintainer`**     | String, Array         | A string or array listing the maintainers of the distribution. [Details](https://pgxn.org/spec#maintainer).
+  •  | **`provides`**       | Object                | Lists the extensions provided by this release of the distribution. [Details](https://pgxn.org/spec#provides).
      | **`description`**    | String                | A longer description of the distribution.
      | **`tags`**           | Array                 | Lists one or more tags (keywords) for the distribution.
-     | **`prereqs`**        | Object                | Lists the names and minimum versions of prerequisite extensions for the configuration, building, testing, and running of the extensions in the distribution. [Details](http://pgxn.org/spec#Prereq.Spec).
-     | **`resources`**      | Object                | Lists online resources related to the distribution, such as source code repositories and bug tracking systems. [Details](http://pgxn.org/spec#resources).
-     | **`no_index`**       | Object                | Lists files and directories that should not be indexed. [Details](http://pgxn.org/spec#no_index).
+     | **`prereqs`**        | Object                | Lists the names and minimum versions of prerequisite extensions for the configuration, building, testing, and running of the extensions in the distribution. [Details](https://pgxn.org/spec#Prereq.Spec).
+     | **`resources`**      | Object                | Lists online resources related to the distribution, such as source code repositories and bug tracking systems. [Details](https://pgxn.org/spec#resources).
+     | **`no_index`**       | Object                | Lists files and directories that should not be indexed. [Details](https://pgxn.org/spec#no_index).
 
-Refer to the [PGXN Meta Spec](http://pgxn.org/spec/) for details on all of
+Refer to the [PGXN Meta Spec](https://pgxn.org/spec/) for details on all of
 these values. This `META.json` file differs from that mandated to be included
 in the distribution files by in the following ways:
 
@@ -62,9 +62,9 @@ API Server Structure
 The structure of the JSON returned by the API server is a superset of that
 returned by a mirror. Some examples:
 
-* [pgTAP 0.25.0 META.json](http://api.pgxn.org/dist/pgtap/0.25.0/META.json)
-* [pair 0.1.2 META.json](http://api.pgxn.org/dist/pair/0.1.2/META.json)
-* [italian_fts 1.2.1 META.json](http://api.pgxn.org/dist/italian_fts/1.2.1/META.json)
+* [pgTAP 0.25.0 META.json](https://api.pgxn.org/dist/pgtap/0.25.0/META.json)
+* [pair 0.1.2 META.json](https://api.pgxn.org/dist/pair/0.1.2/META.json)
+* [italian_fts 1.2.1 META.json](https://api.pgxn.org/dist/italian_fts/1.2.1/META.json)
 
 The API server offers the following additional keys ("P" column indicates keys
 which are always present):
@@ -161,6 +161,6 @@ my $uri = $tmpl->process({
 });
 
 my $req  = HTTP::Tiny->new;
-my $res  = $req->get('http://master.pgxn.org' . $uri);
+my $res  = $req->get('https://master.pgxn.org' . $uri);
 my $meta = decode_json $res->{content};
 ```

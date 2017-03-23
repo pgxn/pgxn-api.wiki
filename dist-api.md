@@ -16,9 +16,9 @@ Mirror API Structure
 The structure of this JSON file on mirror servers is quite simple. A few
 examples:
 
-* [countnulls.json](http://master.pgxn.org/dist/countnulls.json)
-* [pair.json](http://master.pgxn.org/dist/pair.json)
-* [pgmp.json](http://master.pgxn.org/dist/pgmp.json)
+* [countnulls.json](https://master.pgxn.org/dist/countnulls.json)
+* [pair.json](https://master.pgxn.org/dist/pair.json)
+* [pgmp.json](https://master.pgxn.org/dist/pgmp.json)
 
 The contents constitute a single JSON object with the following keys:
 
@@ -75,7 +75,7 @@ The structure of the JSON returned by the distribution API is identical to that
 returned for the latest version of the distribution by the
 [[meta API|meta-api]]. This is to simplify the display of all data for a
 distribution. This is how PGXN::Site shows all the data for a distribution
-with a single API request ([example](http://pgxn.org/dist/pair)). Please refer
+with a single API request ([example](https://pgxn.org/dist/pair)). Please refer
 to the [[meta API documentation|meta-api]] for the details.
 
 Perl Example
@@ -93,6 +93,6 @@ my $tmpl = URI::Template->new($table->{dist});
 my $uri = $tmpl->process({ dist => 'pair' });
 
 my $req  = HTTP::Tiny->new;
-my $res  = $req->get('http://master.pgxn.org' . $uri);
+my $res  = $req->get('https://master.pgxn.org' . $uri);
 my $dist = decode_json $res->{content};
 ```

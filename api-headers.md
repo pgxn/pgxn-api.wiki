@@ -6,7 +6,7 @@ The header is `X-PGXN-API-Version` and identifies the
 [semantic version](http://semver.org/) of the release of [PGXN::API](./)
 that's serving the API:
 
-    > curl -I http://api.pgxn.org/index.json
+    > curl -I https://api.pgxn.org/index.json
     HTTP/1.1 200 OK
     Date: Wed, 27 Apr 2011 00:00:39 GMT
     Content-Type: application/json

@@ -10,11 +10,11 @@ Returns JSON containing PGXN statistics. There are a number of different
 statistics available, specified via the `{stats}` URI Template variable. The
 available stats are:
 
-* [dist.json](http://master.pgxn.org/stats/dist.json)
-* [extension.json](http://master.pgxn.org/stats/extension.json)
-* [tag.json](http://master.pgxn.org/stats/tag.json)
-* [user.json](http://master.pgxn.org/stats/user.json)
-* [summary.json](http://master.pgxn.org/stats/summary.json)
+* [dist.json](https://master.pgxn.org/stats/dist.json)
+* [extension.json](https://master.pgxn.org/stats/extension.json)
+* [tag.json](https://master.pgxn.org/stats/tag.json)
+* [user.json](https://master.pgxn.org/stats/user.json)
+* [summary.json](https://master.pgxn.org/stats/summary.json)
 
 Each is discussed in detail below. The data served by the API Server is
 identical to that served by the Mirror API.
@@ -151,6 +151,6 @@ my $tmpl = URI::Template->new($table->{stats});
 my $uri = $tmpl->process({ stats => 'dists' });
 
 my $req  = HTTP::Tiny->new;
-my $res  = $req->get('http://master.pgxn.org' . $uri);
+my $res  = $req->get('https://master.pgxn.org' . $uri);
 my $dist = decode_json $res->{content};
 ```

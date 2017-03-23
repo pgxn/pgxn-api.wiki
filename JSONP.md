@@ -15,7 +15,7 @@ Server. Mirror servers do not provide JSONP callback functionality.
 Here's a quick example of how it works. First a regular JSON request, returned
 with the content type `application/json`:
 
-    > curl http://api.pgxn.org/tag/md5.json
+    > curl https://api.pgxn.org/tag/md5.json
     {
        "releases": {
           "sha": {
@@ -28,7 +28,7 @@ with the content type `application/json`:
 
 Now we add `callback=foo`, which returns content-type `text/javascript`:
 
-    > curl 'http://api.pgxn.org/tag/md5.json?callback=foo'
+    > curl 'https://api.pgxn.org/tag/md5.json?callback=foo'
     foo({
        "releases": {
           "sha": {
@@ -48,7 +48,7 @@ function pgxn_distros(data) {
     document.write('<dl>');
     for (dist in data.releases) {
         document.write(
-            '<dt><a href=http://pgxn.org/dist/' + dist.toLowerCase() +
+            '<dt><a href=https://pgxn.org/dist/' + dist.toLowerCase() +
             '/>' + dist + '</a></dt>' +
             '<dd>' + data.releases[dist].abstract + '</dd>'
         );
@@ -62,6 +62,6 @@ And then to use it, it's just:
 ```html
 <h2>Recent PGXN Releases</h2>
 <script type="text/javascript"
-         src="http://api.pgxn.org/user/theory.json?callback=pgxn_distros">
+         src="https://api.pgxn.org/user/theory.json?callback=pgxn_distros">
 </script>
 ```
