@@ -9,8 +9,8 @@ distributed network of source code releases. It's modeled on Perl's
 
 This GitHub repository contains the source code for the [PGXN
 API](https://api.pgxn.org). If you're interested in the details of how it
-works, [check it out](./). This wiki, however, documents the REST API provided
-by the API and by PGXN mirror servers.
+works, [check it out](../). This wiki, however, documents the REST API
+provided by the API and by PGXN mirror servers.
 
 Introduction
 ------------
