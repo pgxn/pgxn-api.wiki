@@ -23,10 +23,10 @@ how to find, download, and verify it.
 
 PGXN API servers provide a superset of that functionality. They serve all the
 same APIs, though many of them are augmented with additional data. But they
-also provide additional APIs not supported by mirrors, including a [[full-text
-search|search-api]]. The API server API is most useful for building web
-applications on PGXN, such as the canonical [PGXN site](https://pgxn.org/),
-which is just a thin wrapper around the API.
+also provide additional APIs not supported by mirrors, including a
+[[full-text search|search-api]]. The API server API is most useful for
+building web applications on PGXN, such as the canonical [PGXN
+site](https://pgxn.org/), which is just a thin wrapper around the API.
 
 If you're interested in hacking against the mirror or API server APIs, you've
 come to the right place. This wiki is the central repository documenting these
