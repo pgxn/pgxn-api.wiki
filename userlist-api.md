@@ -9,7 +9,7 @@ User List API
 Returns JSON describing listing all users whose nicknames begin with the
 lowercase ASCII letter specified via the `{letter}` URI template variable. All
 PGXN usernames must start with such a letter, so it's possible to iterate over
-all 26 letters to get a complete list of users. If not users exist with
+all 26 letters to get a complete list of users. If no users exist with
 nicknames beginning with the specified letter, a 404 will be returned.
 
 Structure
