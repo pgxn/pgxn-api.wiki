@@ -30,23 +30,23 @@ few examples:
 The contents constitute a single JSON object with the following keys ("P"
 column indicates keys which are always present):
 
-**P**| **Key**              | **Type**              | **Description**
------|----------------------|-----------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-  •  | **`name`**           | String                | The name of the distribution.
-  •  | **`version`**        | SemVer                | The [semantic version](http://semver.org/) of this release of the distribution.
-  •  | **`abstract`**       | String                | A brief description of the distribution.
-  •  | **`user`**           | String                | The nickname of the user who uploaded this release of the distribution.
-  •  | **`sha1`**           | String                | The SHA1 hash for the [[download|download-api]] for this release of the distribution.
-  •  | **`date`**           | Date                  | The date the release was uploaded to PGXN.
-  •  | **`release_status`** | String                | The status of this release of the distribution. Maybe one of: `stable`, `testing`, `unstable`.
-  •  | **`license`**        | String, Array, Object | The license or licenses under which this release of the distribution is distributed. [Details](https://pgxn.org/spec#license).
-  •  | **`maintainer`**     | String, Array         | A string or array listing the maintainers of the distribution. [Details](https://pgxn.org/spec#maintainer).
-  •  | **`provides`**       | Object                | Lists the extensions provided by this release of the distribution. [Details](https://pgxn.org/spec#provides).
-     | **`description`**    | String                | A longer description of the distribution.
-     | **`tags`**           | Array                 | Lists one or more tags (keywords) for the distribution.
-     | **`prereqs`**        | Object                | Lists the names and minimum versions of prerequisite extensions for the configuration, building, testing, and running of the extensions in the distribution. [Details](https://pgxn.org/spec#Prereq.Spec).
-     | **`resources`**      | Object                | Lists online resources related to the distribution, such as source code repositories and bug tracking systems. [Details](https://pgxn.org/spec#resources).
-     | **`no_index`**       | Object                | Lists files and directories that should not be indexed. [Details](https://pgxn.org/spec#no_index).
+|**P**| **Key**              | **Type**              | **Description**
+|----|----------------------|-----------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| •  | **`name`**           | String                | The name of the distribution.
+| •  | **`version`**        | SemVer                | The [semantic version](http://semver.org/) of this release of the distribution.
+| •  | **`abstract`**       | String                | A brief description of the distribution.
+| •  | **`user`**           | String                | The nickname of the user who uploaded this release of the distribution.
+| •  | **`sha1`**           | String                | The SHA1 hash for the [[download|download-api]] for this release of the distribution.
+| •  | **`date`**           | Date                  | The date the release was uploaded to PGXN.
+| •  | **`release_status`** | String                | The status of this release of the distribution. Maybe one of: `stable`, `testing`, `unstable`.
+| •  | **`license`**        | String, Array, Object | The license or licenses under which this release of the distribution is distributed. [Details](https://pgxn.org/spec#license).
+| •  | **`maintainer`**     | String, Array         | A string or array listing the maintainers of the distribution. [Details](https://pgxn.org/spec#maintainer).
+| •  | **`provides`**       | Object                | Lists the extensions provided by this release of the distribution. [Details](https://pgxn.org/spec#provides).
+|    | **`description`**    | String                | A longer description of the distribution.
+|    | **`tags`**           | Array                 | Lists one or more tags (keywords) for the distribution.
+|    | **`prereqs`**        | Object                | Lists the names and minimum versions of prerequisite extensions for the configuration, building, testing, and running of the extensions in the distribution. [Details](https://pgxn.org/spec#Prereq.Spec).
+|    | **`resources`**      | Object                | Lists online resources related to the distribution, such as source code repositories and bug tracking systems. [Details](https://pgxn.org/spec#resources).
+|    | **`no_index`**       | Object                | Lists files and directories that should not be indexed. [Details](https://pgxn.org/spec#no_index).
 
 Refer to the [PGXN Meta Spec](https://pgxn.org/spec/) for details on all of
 these values. This `META.json` file differs from that mandated to be included
