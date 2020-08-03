@@ -24,14 +24,14 @@ A few examples:
 The contents constitute a single JSON object with the following keys ("P"
 column indicates keys which are always present):
 
-**P**| **Key**        | **Type** | **Description**
------|----------------|----------|------------------------------------------------------
-  •  | **`nickname`** | String   | The user's nickname, or username.
-  •  | **`name`**     | String   | The user's full name.
-  •  | **`email`**    | String   | The user's full email address.
-     | **`uri`**      | String   | The URI for the user's home page.
-     | **`twitter`**  | String   | The user's Twitter username.
-  •  | **`releases`** | Object   | A list of all releases of distributions by the user.
+|**P**| **Key**        | **Type** | **Description**
+|-----|----------------|----------|------------------------------------------------------
+|  •  | **`nickname`** | String   | The user's nickname, or username.
+|  •  | **`name`**     | String   | The user's full name.
+|  •  | **`email`**    | String   | The user's full email address.
+|     | **`uri`**      | String   | The URI for the user's home page.
+|     | **`twitter`**  | String   | The user's Twitter username.
+|  •  | **`releases`** | Object   | A list of all releases of distributions by the user.
      
 ### releases ###
 
