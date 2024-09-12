@@ -36,7 +36,7 @@ column indicates keys which are always present):
 |  •  | **`version`**        | SemVer                | The [semantic version](http://semver.org/) of this release of the distribution.
 |  •  | **`abstract`**       | String                | A brief description of the distribution.
 |  •  | **`user`**           | String                | The nickname of the user who uploaded this release of the distribution.
-|  •  | **`sha1`**           | String                | The SHA1 hash for the [[download|download-api]] for this release of the distribution.
+|  •  | **`sha1`**           | String                | The SHA1 hash for the [download](download-api) for this release of the distribution.
 |  •  | **`date`**           | Date                  | The date the release was uploaded to PGXN.
 |  •  | **`release_status`** | String                | The status of this release of the distribution. Maybe one of: `stable`, `testing`, `unstable`.
 |  •  | **`license`**        | String, Array, Object | The license or licenses under which this release of the distribution is distributed. [Details](https://pgxn.org/spec#license).
